@@ -1,0 +1,326 @@
+{
+    "updatedAt":  "2026-11-29T22:23:43.4991081+00:00",
+    "failedFeeds":  [
+
+                    ],
+    "items":  [
+                  {
+                      "title":  "Califórnia processa OpenAI por ciberataques de modelos de IA contra Hugging Face e outras empresas",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/california-processa-openai-por-ciberataques-de-modelos-de-ia-contra-hugging-face-e-outras-empresas.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1794873000000
+                  },
+                  {
+                      "title":  "Novas regras de Trump para chips de IA preocupam Sudeste Asiático",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/novas-regras-de-trump-para-chips-de-ia-preocupam-sudeste-asiatico.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795010880000
+                  },
+                  {
+                      "title":  "Amazon negocia compra de startup de IA por US$ 7,5 bilhões",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/amazon-negocia-compra-de-startup-de-ia-por-us-75-bilhoes.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795455060000
+                  },
+                  {
+                      "title":  "Dos algoritmos ao aroma: como a IA está mudando a criação de perfumes",
+                      "url":  "https://g1.globo.com/tecnologia/noticia/2026/11/21/dos-algoritmos-ao-aroma-como-a-ia-esta-mudando-a-criacao-de-perfumes.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795240801000
+                  },
+                  {
+                      "title":  "Trump afirma que agência planeja obrigar uso do termo superinteligência para IA",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/trump-afirma-que-agencia-planeja-obrigar-uso-do-termo-superinteligencia-para-ia.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795967760000
+                  },
+                  {
+                      "title":  "Jacob Pinheiro Goldberg dá palestra sobre linguagem e IA na Escola Paulista da Magistratura",
+                      "url":  "https://www1.folha.uol.com.br/colunas/monicabergamo/2026/11/jacob-pinheiro-goldberg-da-palestra-sobre-linguagem-e-ia-na-escola-paulista-da-magistratura.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795978800000
+                  },
+                  {
+                      "title":  "Ataque cibernético com IA atingiu Comissão Europeia em outubro",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/ataque-cibernetico-com-ia-atingiu-comissao-europeia-em-outubro.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795096800000
+                  },
+                  {
+                      "title":  "É #FAKE vídeo de balões de Dora Aventureira e agentes do ICE em desfile de Ação de Graças de Nova York; cena foi criada com IA",
+                      "url":  "https://g1.globo.com/fato-ou-fake/noticia/2026/11/27/e-fake-video-de-baloes-de-dora-aventureira-e-agentes-do-ice-em-desfile-de-acao-de-gracas-de-nova-york-cena-foi-criada-com-ia.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795789580000
+                  },
+                  {
+                      "title":  "Ataques cibernéticos, IA ou atualizações pendentes: o que há por trás da onda de apagões dos últimos dias",
+                      "url":  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/21/ataques-ciberneticos-ia-ou-atualizacoes-pendentes-o-que-ha-por-tras-da-onda-de-apagoes-dos-ultimos-dias.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795256824000
+                  },
+                  {
+                      "title":  "Nvidia suspende envio de chips de IA aprovados pelos EUA para China",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/nvidia-suspende-envio-de-chips-de-ia-aprovados-pelos-eua-para-china.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1794998940000
+                  },
+                  {
+                      "title":  "IA X ferrovias: duas histórias de expansão dos investimentos",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/ia-x-ferrovias-duas-historias-de-expansao-dos-investimentos.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795641300000
+                  },
+                  {
+                      "title":  "IA e matemática: entramos na era das verdades que não entendemos",
+                      "url":  "https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/11/ia-e-matematica-entramos-na-era-das-verdades-que-nao-entendemos.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795366800000
+                  },
+                  {
+                      "title":  "Espionagem chinesa que mira chips de IA antecede escândalo envolvendo Nvidia",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/espionagem-chinesa-que-mira-chips-de-ia-antecede-escandalo-envolvendo-nvidia.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795424400000
+                  },
+                  {
+                      "title":  "China recorre a modelos de IA dos EUA para treinar concorrentes nacionais",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/china-recorre-a-modelos-de-ia-dos-eua-para-treinar-concorrentes-nacionais.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1794914160000
+                  },
+                  {
+                      "title":  "Oregon e Virgínia processam SpaceX por imagens sexualizadas geradas por IA",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/oregon-e-virginia-processam-spacex-por-imagens-sexualizadas-geradas-por-ia.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795475220000
+                  },
+                  {
+                      "title":  "Ataque com uso de IA leva Comissão Europeia a tirar aplicativos do ar",
+                      "url":  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/19/comissao-europeia-ataque-hacker.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795094293000
+                  },
+                  {
+                      "title":  "TSMC endurece restrições a chips de IA da China após novas regras dos EUA fecharem brecha na fabricação, dizem fontes",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/tsmc-endurece-restricoes-a-chips-de-ia-da-china-apos-novas-regras-dos-eua-fecharem-brecha-na-fabricacao-dizem-fontes.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795174380000
+                  },
+                  {
+                      "title":  "Restrição dos EUA a exportação de chips de IA entra em vigor e pode atrasar compras no Brasil",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/restricao-dos-eua-a-exportacao-de-chips-de-ia-entra-em-vigor-e-pode-atrasar-compras-no-brasil.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795071600000
+                  },
+                  {
+                      "title":  "CEO da Amazon diz que EUA precisam construir data centers para não serem superados pela China em IA",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/ceo-da-amazon-diz-que-eua-precisam-construir-data-centers-para-nao-serem-superados-pela-china-em-ia.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1794962700000
+                  },
+                  {
+                      "title":  "Cientista da OpenAI propõe limitar uso de IA no setor com base na inteligência dos modelos",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/cientista-da-openai-propoe-limitar-uso-de-ia-no-setor-com-base-na-inteligencia-dos-modelos.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795394040000
+                  },
+                  {
+                      "title":  "Retorno de Huang à Nvidia traz à tona debate sobre IA de código aberto",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/retorno-de-huang-a-nvidia-traz-a-tona-debate-sobre-ia-de-codigo-aberto.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795607460000
+                  },
+                  {
+                      "title":  "Compra de supercomputador de IA por Lula dependerá de aval da Casa Branca, dizem servidores",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/compra-de-supercomputador-de-ia-por-lula-dependera-de-aval-da-casa-branca-dizem-servidores.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795100400000
+                  },
+                  {
+                      "title":  "Xi pede cooperação dos EUA para manter IA sob controle humano; Trump recusa regulamentação mundial",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/xi-pede-cooperacao-dos-eua-para-manter-ia-sobre-controle-humano-trump-recusa-regulamentacao-mundial.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795088640000
+                  },
+                  {
+                      "title":  "Google ameaça seu próprio negócio de buscas com investida em IA",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/google-ameaca-seu-proprio-negocio-de-buscas-com-investida-em-ia.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795158000000
+                  },
+                  {
+                      "title":  "Meu namorado escreve bilhetes de amor com IA, estou errada por ficar chateada?",
+                      "url":  "https://www1.folha.uol.com.br/equilibrio/2026/11/meu-namorado-escreve-bilhetes-de-amor-com-ia-estou-errada-por-ficar-chateada.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795986000000
+                  },
+                  {
+                      "title":  "Governo Lula avalia impacto de restrição dos EUA à importação de chips de IA",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/governo-lula-avalia-impacto-de-restricao-dos-eua-a-importacao-de-chips-de-ia.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1794943380000
+                  },
+                  {
+                      "title":  "TikTok lança ferramentas para identificar conteúdos de IA e deepfakes; veja como funcionam",
+                      "url":  "https://g1.globo.com/tecnologia/noticia/2026/11/20/tiktok-ferramentas-para-identificar-ia-e-deepfakes.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795210205000
+                  },
+                  {
+                      "title":  "IA confundiu pacote de Doritos com arma, afirma ação movida por adolescentes",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/ia-confundiu-pacote-de-doritos-com-arma-afirma-acao-movida-por-adolescentes.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795182840000
+                  },
+                  {
+                      "title":  "Estudantes processam empresa de tecnologia por erro em sistema de IA que confundiu pacote de salgadinho com arma",
+                      "url":  "https://g1.globo.com/tecnologia/noticia/2026/11/20/estudantes-entram-com-processo-contra-empresa-de-tecnologia-por-erro-em-sistema-de-ia-que-confundiu-pacote-de-salgadinho-com-arma.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795176904000
+                  },
+                  {
+                      "title":  "Musk ganha sinal verde para data center de IA com constelação de satélites",
+                      "url":  "https://www.uol.com.br/tilt/colunas/carlos-affonso-de-souza/2026/11/29/musk-ganha-sinal-verde-para-data-center-de-ia-com-constelacao-de-satelites.htm",
+                      "source":  "UOL",
+                      "publishedAt":  1795941000000
+                  },
+                  {
+                      "title":  "Meta e TikTok se unem ao Google contra mudanças na lei de direitos autorais da Indonésia sobre IA",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/meta-e-tiktok-se-unem-ao-google-contra-mudancas-na-lei-de-direitos-autorais-da-indonesia-sobre-ia.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795540920000
+                  },
+                  {
+                      "title":  "Chefe da ONU pede acordo global para conter riscos da IA",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/chefe-da-onu-pede-acordo-global-para-conter-riscos-da-ia.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795484400000
+                  },
+                  {
+                      "title":  "Minha semana usando o Muse, a grande aposta da Meta na corrida de IA: \u0027Útil, mas atrapalhado\u0027",
+                      "url":  "https://g1.globo.com/inovacao/noticia/2026/11/29/minha-semana-usando-o-muse-a-grande-aposta-da-meta-na-corrida-de-ia-util-mas-atrapalhado.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795929029000
+                  },
+                  {
+                      "title":  "Anthropic x OpenAI: como a rivalidade entre os CEOs virou símbolo da corrida pelo domínio da IA",
+                      "url":  "https://g1.globo.com/tecnologia/noticia/2026/11/20/anthropic-x-openai-como-a-rivalidade-entre-os-ceos-virou-simbolo-da-corrida-pelo-dominio-da-ia.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795154400000
+                  },
+                  {
+                      "title":  "Empresas de IA impulsionam aluguéis de escritórios em Nova York e apertam oferta já restrita",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/empresas-de-ia-impulsionam-alugueis-de-escritorios-em-nova-york-e-apertam-oferta-ja-restrita.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795964580000
+                  },
+                  {
+                      "title":  "Saída de Jensen Huang da Nvidia pode frear a onda da IA?",
+                      "url":  "https://g1.globo.com/inovacao/noticia/2026/11/21/saida-de-jensen-huang-da-nvidia-pode-frear-a-onda-da-ia.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795240800000
+                  },
+                  {
+                      "title":  "Dicionário Cambridge escolhe \u0027humano\u0027 como palavra do ano de 2026, em reação à IA",
+                      "url":  "https://www1.folha.uol.com.br/tec/2026/11/dicionario-cambridge-escolhe-humano-como-palavra-do-ano-de-2026-em-reacao-a-ia.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795014300000
+                  },
+                  {
+                      "title":  "Presidente de gigante chinês alerta para risco de bolha na IA antes de reunião entre Xi e Trump",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/presidente-de-gigante-chines-alerta-para-risco-de-bolha-na-ia-antes-de-reuniao-entre-xi-e-trump.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1794930000000
+                  },
+                  {
+                      "title":  "IA chinesa avança no Brasil com preço da nuvem 40% menor e contratos com governo",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/ia-chinesa-avanca-no-brasil-com-preco-da-nuvem-40-menor-e-contratos-com-governo.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1794828000000
+                  },
+                  {
+                      "title":  "IA vira economista e produz profusão de estudos, mas erra e ainda não iguala humanos em boas ideias",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/ia-vira-economista-e-produz-profusao-de-estudos-mas-erra-e-ainda-nao-iguala-humanos-em-boas-ideias.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795836600000
+                  },
+                  {
+                      "title":  "Pressa para corrigir falhas identificadas por IA pode ter causado apagões nos EUA",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/pressa-para-corrigir-falhas-identificadas-por-ia-pode-causar-apagoes-nos-eua.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795028520000
+                  },
+                  {
+                      "title":  "Governo Trump liberou quase 900 mil chips avançados de IA para empresas chinesas, diz comitê dos EUA",
+                      "url":  "https://g1.globo.com/tecnologia/noticia/2026/11/19/governo-trump-liberou-quase-900-mil-chips-avancados-de-ia-para-empresas-chinesas-diz-comite-dos-eua.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795125015000
+                  },
+                  {
+                      "title":  "Recorde da Anthropic em estreia na bolsa de valores conseguirá impedir o estouro da bolha da IA?",
+                      "url":  "https://g1.globo.com/tecnologia/noticia/2026/11/19/recorde-da-anthropic-em-estreia-na-bolsa-de-valores-conseguira-impedir-o-estouro-da-bolha-da-ia.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795083904000
+                  },
+                  {
+                      "title":  "Efeito Jensen Huang: retorno à Nvidia impulsiona bolsas, mas riscos para setor de IA persistem",
+                      "url":  "https://g1.globo.com/economia/noticia/2026/11/24/volta-de-huang-a-nvidia-reanima-bolsas-e-acoes-de-tecnologia.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795520151000
+                  },
+                  {
+                      "title":  "Para a IA, cidades brasileiras são feias e inseguras",
+                      "url":  "https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/11/para-a-ia-cidades-brasileiras-sao-feias-e-inseguras.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795968000000
+                  },
+                  {
+                      "title":  "Nas escolas, 1 em cada 8 meninos admite ter criado nudes com IA; alunas e professoras são as vítimas",
+                      "url":  "https://g1.globo.com/educacao/noticia/2026/11/28/safernet-estudo-deepfake-escola.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795862555000
+                  },
+                  {
+                      "title":  "Trump diz que discutiu IA com Xi Jinping e que mencionou apenas \u0027brevemente\u0027 situação do ex-CEO da Nvidia",
+                      "url":  "https://g1.globo.com/mundo/noticia/2026/11/18/trump-diz-que-nao-discutiu-situacao-do-ceo-da-nvidia-com-xi-jinping.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795048465000
+                  },
+                  {
+                      "title":  "Anthropic estreia na Nasdaq com IPO recorde de US$ 81 bilhões e testa apetite de investidores por IA",
+                      "url":  "https://g1.globo.com/economia/noticia/2026/11/19/anthropic-estreia-na-nasdaq-investidores.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1795103497000
+                  },
+                  {
+                      "title":  "China ameaça retaliar contra EUA por restrições a chips de IA que também afetam o Brasil",
+                      "url":  "https://g1.globo.com/tecnologia/noticia/2026/11/17/china-ameaca-retaliar-contra-eua-por-restricoes-a-chips-de-ia-que-tambem-afetam-o-brasil.ghtml",
+                      "source":  "G1",
+                      "publishedAt":  1794931500000
+                  },
+                  {
+                      "title":  "Lagarde, do BCE, diz que ameaças cibernéticas ampliadas pela IA são sua principal preocupação",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/lagarde-do-bce-diz-que-ameacas-ciberneticas-ampliadas-pela-ia-sao-sua-principal-preocupacao.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795195740000
+                  },
+                  {
+                      "title":  "Regras americanas podem atrasar modelos de IA de empresas chinesas",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/regras-americanas-podem-atrasar-modelos-de-ia-de-empresas-chinesas.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795704780000
+                  },
+                  {
+                      "title":  "IA não representa risco para a humanidade e superinteligência não virá dos modelos atuais, diz Yann Le Cun",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/ia-nao-representa-risco-para-a-humanidade-e-superinteligencia-nao-vira-dos-modelos-atuais-diz-yann-le-cun.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795197600000
+                  },
+                  {
+                      "title":  "IA acaba com era do software barato e cria indústria pesada que se autodestrói",
+                      "url":  "https://c-level.folha.uol.com.br/ia/2026/11/ia-acaba-com-era-do-software-barato-e-cria-industria-pesada-que-se-autodestroi.shtml",
+                      "source":  "Folha de S.Paulo",
+                      "publishedAt":  1795917600000
+                  }
+              ]
+}

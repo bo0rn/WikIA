@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Notícias brasileiras relacionadas à inteligência artificial, com fonte e link para as matérias originais.">
+  <title>WikIA — Notícias brasileiras sobre IA</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/noticias-brasileiras.css">
+</head>
+
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a href="./index.html" class="logo" aria-label="WikIA, página inicial">
+        <img src="./css/assets/imagens/logo-wikia-transparente-v2.png" alt="Logo WikIA" class="logo-img">
+      </a>
+      <nav id="nav" aria-label="Principal">
+        <ul>
+          <li><a href="./index.html">Início</a></li>
+          <li><a href="#fontes">Fontes e feeds</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="nav" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main class="wrap external-news-page">
+    <section class="external-news-intro" aria-labelledby="external-news-title">
+      <span class="tag">Atualização automática por RSS</span>
+      <h1 id="external-news-title">Notícias brasileiras sobre inteligência artificial</h1>
+      <p>Encontre destaques sobre IA publicados pela Agência Brasil, G1, UOL e Folha de S.Paulo. Escolha um período entre a última hora e o último ano; cada resultado mostra somente o título, a data, a fonte e o link original.</p>
+    </section>
+
+    <section class="external-news-section" aria-labelledby="results-title">
+      <div class="section-title">
+        <h2 id="results-title">Notícias relacionadas à IA</h2>
+        <button class="back external-news-refresh" id="refresh-external-news" type="button">Recarregar lista</button>
+      </div>
+      <div class="external-news-filters">
+        <div class="external-news-filter-control">
+          <label class="external-news-label" for="external-news-period">Período</label>
+          <select class="external-news-period" id="external-news-period">
+            <option value="1">Última hora</option>
+            <option value="6">Últimas 6 horas</option>
+            <option value="12">Últimas 12 horas</option>
+            <option value="24">Últimas 24 horas</option>
+            <option value="168">Últimos 7 dias</option>
+            <option value="720" selected>Últimos 30 dias</option>
+            <option value="2160">Últimos 3 meses</option>
+            <option value="4320">Últimos 6 meses</option>
+            <option value="8760">Último ano</option>
+          </select>
+        </div>
+        <div class="external-news-filter-control">
+          <label class="external-news-label" for="external-news-filter">Filtrar por palavra-chave</label>
+          <input class="input-field external-news-filter" id="external-news-filter" type="search" placeholder="Ex.: educação, ChatGPT, pesquisa">
+        </div>
+      </div>
+      <p class="external-news-coverage">Os feeds fornecem uma seleção limitada de notícias recentes. Períodos maiores filtram os itens recebidos, mas não garantem acesso ao arquivo histórico completo de cada veículo.</p>
+      <p class="external-news-status" id="external-news-status" aria-live="polite">Carregando os destaques…</p>
+      <div class="grid external-news-grid" id="external-news-list" aria-live="polite"></div>
+    </section>
+
+    <section class="concept-section concept-sources external-news-sources" id="fontes" aria-labelledby="external-sources-title">
+      <div class="section-title">
+        <h2 id="external-sources-title">Fontes, links e condições de uso</h2>
+      </div>
+      <p>Uma rotina do projeto consulta os feeds RSS oficiais e salva os metadados em um arquivo local, evitando bloqueios CORS no navegador. Os cartões mostram somente manchete, data, veículo e link original; não exibem imagens, descrições nem o texto das matérias. A disponibilidade de RSS não substitui os termos de uso de cada veículo; confira as regras antes de qualquer republicação comercial.</p>
+      <p>Os termos da Folha mencionam autorização por escrito para reprodução de conteúdo. O feed é usado aqui apenas para localizar manchetes e direcionar à publicação original; confirme as condições com o veículo antes de qualquer uso comercial.</p>
+      <p>A Agência Pública permite republicação sob licença CC BY-ND, com condições como manter o artigo integral e sem edição, dar crédito e incluir o link original. Esta página apenas direciona ao veículo e às regras; não reproduz seu conteúdo.</p>
+      <p>Feeds utilizados e páginas oficiais:</p>
+      <ul class="external-news-source-links">
+        <li><a href="https://agenciabrasil.ebc.com.br/" target="_blank" rel="noopener noreferrer">Agência Brasil / EBC</a> · <a href="https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml" target="_blank" rel="noopener noreferrer">feed RSS</a></li>
+        <li><a href="https://g1.globo.com/" target="_blank" rel="noopener noreferrer">G1</a> · <a href="https://g1.globo.com/tecnologia/noticia/2012/11/siga-o-g1-por-rss.html" target="_blank" rel="noopener noreferrer">sobre RSS</a> · <a href="https://g1.globo.com/rss/g1/" target="_blank" rel="noopener noreferrer">feed geral</a> · <a href="https://g1.globo.com/rss/g1/tecnologia/" target="_blank" rel="noopener noreferrer">feed de tecnologia</a></li>
+        <li><a href="https://www.uol.com.br/" target="_blank" rel="noopener noreferrer">UOL</a> · <a href="https://tecnologia.uol.com.br/ultnot/receba-noticias/" target="_blank" rel="noopener noreferrer">sobre RSS</a> · <a href="https://rss.uol.com.br/feed/noticias.xml" target="_blank" rel="noopener noreferrer">feed geral</a> · <a href="https://rss.tecnologia.uol.com.br/ultnot/index.xml" target="_blank" rel="noopener noreferrer">feed de tecnologia</a></li>
+        <li><a href="https://www.folha.uol.com.br/" target="_blank" rel="noopener noreferrer">Folha de S.Paulo</a> · <a href="https://www1.folha.uol.com.br/feed/" target="_blank" rel="noopener noreferrer">diretório RSS</a> · <a href="https://www1.folha.uol.com.br/paineldoleitor/2020/04/termos-e-condicoes-de-uso-folha-de-spaulo.shtml" target="_blank" rel="noopener noreferrer">termos de uso</a></li>
+        <li><a href="https://apublica.org/" target="_blank" rel="noopener noreferrer">Agência Pública</a> · <a href="https://apublica.org/republish-our-stories/" target="_blank" rel="noopener noreferrer">regras de republicação</a></li>
+        <li><a href="https://www.camara.leg.br/noticias/" target="_blank" rel="noopener noreferrer">Agência Câmara</a> · <a href="https://www.camara.leg.br/noticias/rss" target="_blank" rel="noopener noreferrer">feed RSS</a></li>
+        <li><a href="https://www12.senado.leg.br/noticias/" target="_blank" rel="noopener noreferrer">Agência Senado</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-brand">
+        <a href="./index.html" aria-label="WikIA, página inicial">
+          <img src="./css/assets/imagens/logo-wikia-transparente-v2.png" alt="Logo WikIA" class="logo-img footer-logo">
+        </a>
+      </div>
+      <div>Notícias externas · Leia as matérias completas nas fontes originais</div>
+    </div>
+  </footer>
+
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script src="./script/motion.js"></script>
+  <script src="./script/noticias-brasileiras.js"></script>
+</body>
+</html>
