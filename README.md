@@ -22,7 +22,8 @@ Como o navegador carrega notícias com `fetch()`, abra o site por HTTP, não dir
 2. Inicie um servidor estático, por exemplo com a extensão Live Server.
 3. Acesse o endereço HTTP indicado pelo servidor, normalmente `http://127.0.0.1:5500/`.
 
-Também é possível acessar através do link do Github Pages: ```bo0rn.github.io/WikIA/index.html```
+Também é possível acessar através do link do Github Pages. [Visite o site oficial:](bo0rn.github.io/WikIA/index.html)
+
 
 ## Estrutura
 
