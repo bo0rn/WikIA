@@ -42,9 +42,6 @@ docs/
     INSTRUCOES.txt           Guia de edição de matérias e referências
 ```
 
-## Adicionar ou editar uma notícia
-
-Consulte [`docs/noticias/INSTRUCOES.txt`](docs/noticias/INSTRUCOES.txt) antes de editar os arquivos JSON. O guia descreve o formato aceito, como cadastrar fontes e como manter o índice de notícias sincronizado.
 
 ## Licença
 
