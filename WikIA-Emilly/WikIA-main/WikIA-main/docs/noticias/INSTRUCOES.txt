@@ -1,0 +1,80 @@
+GUIA DE EDIÇÃO DE NOTÍCIAS — WIKIA
+
+1. FORMATO DO ARQUIVO
+
+Cada matéria deve ser salva como JSON válido em um arquivo no formato
+noticia-N.json, dentro desta pasta. N é o número inteiro da matéria. O
+carregador atual procura os arquivos noticia-1.json até noticia-12.json;
+ao adicionar uma matéria, atualize também totalNoticias em
+docs/script/script.js. (Ou seja, se for adicionar mais de 12 noticias terá que corrigir o script)
+
+JSON não aceita comentários // ou /* ... */. Não inclua comentários no
+arquivo: eles impedem que o navegador interprete os dados. Use este guia
+para registrar instruções e mantenha os campos abaixo no formato indicado.
+
+Exemplo:
+
+{
+  "id": 13,
+  "cat": "Tecnologia",
+  "t": "Título claro e específico da matéria",
+  "r": "Resumo curto que apresenta o principal fato.",
+  "imgId": "photo-1677442136019-21780ecad995",
+  "d": "21 out 2026",
+  "h": "09:30",
+  "paragrafos": [
+    "Primeiro parágrafo: apresente o fato principal e seu contexto.",
+    "Segundo parágrafo: explique os dados, impactos e declarações relevantes."
+  ],
+  "fontes": [
+    {
+      "titulo": "Nome da publicação ou documento consultado",
+      "url": "https://exemplo.org/reportagem"
+    }
+  ]
+}
+
+2. CAMPOS
+
+- id: número único da matéria.
+- cat: uma destas categorias: Tecnologia, Saúde, Educação, Negócios ou Ética.
+- t: título objetivo, sem exagerar ou afirmar algo que o texto não comprova.
+- r: resumo da notícia, diferente do título e fiel aos fatos.
+- imgId: identificador de uma imagem do Unsplash usado pelo site.
+- d e h: data e horário apresentados na matéria.
+- paragrafos: lista de strings; cada item é um parágrafo separado.
+- fontes: lista de referências com titulo e url. Use [] somente enquanto
+  nenhuma referência tiver sido cadastrada.
+
+3. COMO ESCREVER A MATÉRIA
+
+- Separe fatos, opiniões e previsões. Atribua declarações à pessoa ou
+  instituição que as fez.
+- Evite afirmações genéricas, sensacionalismo, promessas e linguagem que
+  apresente estimativas como certezas.
+- Revise nomes, datas, números, ortografia e coerência entre título, resumo
+  e corpo. Não use texto de preenchimento.
+- Não invente citações, resultados, especialistas ou referências.
+
+4. FONTES E REFERÊNCIAS
+
+Cadastre cada fonte no array fontes, no final do JSON. Informe um título
+identificável e um endereço absoluto começando com https:// (ou http://
+quando não houver alternativa segura). Sempre que possível, prefira a
+publicação original, estudos, documentos oficiais e fontes primárias.
+
+Confira se a página existe, sustenta a afirmação associada e pode ser
+consultada. Para uma matéria baseada em várias afirmações, cite as fontes
+relevantes; não use apenas a página inicial de uma organização. O site
+exibe os endereços cadastrados na seção “Fontes e referências” ao final
+da notícia. Se o array estiver vazio, a página informa que nenhuma fonte
+foi cadastrada; isso não significa que a matéria foi verificada.
+
+5. VERIFICAÇÃO ANTES DE SALVAR
+
+- Confirme que o JSON usa aspas duplas e não possui vírgula após o último
+  item.
+- Verifique que o id e o nome do arquivo correspondem.
+- Ao adicionar novos arquivos, atualize totalNoticias em
+  docs/script/script.js e teste a página por HTTP, por exemplo usando a extensão
+  VS Code Live Server.
