@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WikIA — Notícias sobre Inteligência Artificial</title>
+    <meta name="description" content="Portal de notícias sobre inteligência artificial: tecnologia, saúde, educação, negócios e ética.">
+    <link rel="icon" type="image/png" href="./css/assets/imagens/logo-wikia-transparente-v2.png">
+    <link rel="stylesheet" href="./css/style.css">
+  </head>
+
+<body>
+  <header class="site">
+  <div class="wrap">
+    <a href="#/" class="logo" aria-label="WikIA, página inicial"><img src="./css/assets/imagens/logo-wikia-transparente-v2.png" alt="Logo do site" class="logo-img"></a>
+      <nav id="nav" aria-label="Principal">
+        <ul>
+        <li><a href="#/" data-r="">Início</a></li>
+        <li><a href="#/categoria/Tecnologia" data-r="Tecnologia">Tecnologia</a></li>
+        <li><a href="#/categoria/Educação" data-r="Educação">Educação</a></li>
+        <li><a href="#/categoria/Regulamentação" data-r="Regulamentação">Regulamentação</a></li>
+        <li><a href="#/categoria/Saúde" data-r="Saúde">Saúde</a></li>
+        <li><a href="#/categoria/Notícias recentes" data-r="Notícias recentes">Notícias recentes</a></li>
+        </ul>
+    </nav>
+
+    <div class="input-container">
+    <div class="input-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="24" height="24" fill="currentColor">
+      <path d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z"/>
+      </svg>
+    </div>
+    <input
+      type="text"
+      class="input-field"
+      id="searchInput"
+      placeholder="Buscar por Noticias, Categorias ou Conteúdos"
+    >
+    </div>
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="nav" aria-expanded="false">☰</button>
+  </header>
+
+  <main class="wrap">
+    <section class="page" id="p-home">
+
+      <div class="hero-grid">
+        <a class="hero concepts-teaser" href="./conceitosIA.html" aria-label="Acessar o guia de conceitos básicos de inteligência artificial">
+          <div class="txt">
+            <span class="tag">Guia essencial</span>
+            <h1>Entenda a inteligência artificial</h1>
+            <p>Descubra o que é IA, como ela se popularizou, seus benefícios, riscos e formas de usar no dia a dia.</p>
+            <span class="btn">Acessar conceitos de IA <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+      </div>
+
+      <div id="cats"></div>
+    </section>
+
+    <section class="page" id="p-cat">
+      <div class="section-title"><h2 id="cat-title"></h2></div>
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="cat-grid"></div>
+    </section>
+
+    <section class="page" id="p-art">
+      <div class="accessibility-menu-row">
+        <div class="accessibility-menu">
+          <button class="accessibility-menu-toggle" type="button" aria-label="Abrir controles de acessibilidade" aria-controls="article-accessibility-controls" aria-expanded="false">
+            <span aria-hidden="true">☰</span>
+          </button>
+          <div class="accessibility-panel" id="article-accessibility-controls" role="group" aria-label="Controles de acessibilidade" hidden>
+            <div class="accessibility-font-controls">
+              <button type="button" data-font-adjust="-1" aria-label="Diminuir tamanho do texto" title="Diminuir tamanho do texto">A−</button>
+              <button type="button" data-font-adjust="1" aria-label="Aumentar tamanho do texto" title="Aumentar tamanho do texto">A+</button>
+            </div>
+            <label for="article-page-theme">Tema da página</label>
+            <select id="article-page-theme" aria-label="Tema da página">
+              <option value="padrao">Padrão</option>
+              <option value="claro">Claro</option>
+              <option value="alto-contraste">Escuro de alto contraste</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <button class="back" onclick="history.back()">← Voltar</button>
+      <article class="article" id="art"></article>
+    </section>
+
+    <section class="page" id="p-sobre">
+      <div class="about">
+        <h1>Sobre o portal</h1>
+        <p>Este portal é dedicado a explicar, com clareza e responsabilidade, como a inteligência artificial está transformando a tecnologia, a saúde, a educação, os negócios e a sociedade.</p>
+        <p>Apostamos na acessibilidade: o portal conta com o widget VLibras, que traduz o conteúdo para a Língua Brasileira de Sinais, além de controles para ajustar o tamanho do texto e o tema da página.</p>
+        <p>Contato: redacao@iaemfoco.com.br</p>
+      </div>
+    </section>
+  </main>
+
+<!-- Footer -->
+  <div class="footer-main">
+      <div class="footer-brand">
+        <h2>IA em Foco</h2>
+        <p>Notícias, informações e novidades sobre Inteligência Artificial.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Navegação</h3>
+        <a href="#inicio">Início</a>
+        <a href="#tecnologia">Tecnologia</a>
+        <a href="#educacao">Educação</a>
+        <a href="#regulamentacao">Regulamentação</a>
+        <a href="#saude">Saúde</a>
+      </div>
+
+      <div class="footer-accessibility">
+        <h3>Acessibilidade</h3>
+        <p>Este portal conta com o recurso de acessibilidade em Libras através do VLibras.</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 IA em Foco. Todos os direitos reservados.</p>
+      <span>Informação e tecnologia em um só lugar.</span>
+    </div>
+</footer>
+
+<!-- VLibras Plugin -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
+  </div>
+
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+  <script src="./script/motion.js"></script>
+  <script src="./script/script.js"></script>
+  <script src="./script/barraPesquisa.js"></script>
+  <script src="./script/acessibilidade.js"></script>
+</body>
+</html>
