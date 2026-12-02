@@ -47,6 +47,20 @@ async function carregarNoticia(numero) {
     const paragrafos = Array.isArray(dados.paragrafos)
       ? dados.paragrafos.filter(paragrafo => typeof paragrafo === "string")
       : [];
+    const subtitulos = dados.subt
+      ? (Array.isArray(dados.subt) ? dados.subt : [dados.subt])
+          .flatMap(subtitulo => {
+            if (!subtitulo || typeof subtitulo.t !== "string") return [];
+
+            const titulo = subtitulo.t.trim();
+            const textos = Array.isArray(subtitulo.paragrafos)
+              ? subtitulo.paragrafos.filter(paragrafo => typeof paragrafo === "string")
+              : [];
+
+            if (!titulo || textos.length === 0) return [];
+            return [{ t: titulo, paragrafos: textos }];
+          })
+      : [];
     const fontesRecebidas = Array.isArray(dados.fontes) ? dados.fontes : [];
     const fontes = fontesRecebidas.flatMap(fonte => {
       if (!fonte || typeof fonte.titulo !== "string" || typeof fonte.url !== "string") {
@@ -73,16 +87,31 @@ async function carregarNoticia(numero) {
       console.warn(`Algumas fontes da notícia ${numero} foram ignoradas por estarem inválidas.`);
     }
 
+    let imagem = dados.img;
+    if (typeof imagem === "string" && imagem.trim()) {
+      imagem = imagem.trim();
+      if (!/^https?:\/\//i.test(imagem) && !imagem.startsWith("/")) {
+        imagem = new URL(imagem, url).href;
+      }
+    } else {
+      imagem = img(dados.imgId);
+    }
+
     // * Padroniza os nomes dos campos usados pelos componentes do site.
     return {
       id: dados.id || numero,
       cat: dados.cat,
       t: dados.t,
       r: dados.r,
-      img: dados.img || img(dados.imgId),
+      img: imagem,
       d: dados.d,
       h: dados.h,
-      conteudoHtml: paragrafos.map(paragrafo => `<p>${paragrafo}</p>`).join(""),
+      conteudoHtml:
+        paragrafos.map(paragrafo => `<p>${paragrafo}</p>`).join("") +
+        subtitulos.map(subtitulo =>
+          `<h2>${subtitulo.t}</h2>` +
+          subtitulo.paragrafos.map(paragrafo => `<p>${paragrafo}</p>`).join("")
+        ).join(""),
       fontes
     };
   } finally {
