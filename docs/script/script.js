@@ -62,14 +62,20 @@ async function carregarNoticia(numero) {
           })
       : [];
     const fontesRecebidas = Array.isArray(dados.fontes) ? dados.fontes : [];
+    let fontesInvalidas = 0;
     const fontes = fontesRecebidas.flatMap(fonte => {
       if (!fonte || typeof fonte.titulo !== "string" || typeof fonte.url !== "string") {
+        fontesInvalidas++;
         return [];
       }
 
       const titulo = fonte.titulo.trim();
       const endereco = fonte.url.trim();
-      if (!titulo || !endereco) return [];
+      if (!titulo && !endereco) return [];
+      if (!titulo || !endereco) {
+        fontesInvalidas++;
+        return [];
+      }
 
       try {
         const url = new URL(endereco);
@@ -77,13 +83,15 @@ async function carregarNoticia(numero) {
           return [{ titulo, url: url.href }];
         }
       } catch {
+        fontesInvalidas++;
         return [];
       }
 
+      fontesInvalidas++;
       return [];
     });
 
-    if (fontes.length !== fontesRecebidas.length) {
+    if (fontesInvalidas > 0) {
       console.warn(`Algumas fontes da notícia ${numero} foram ignoradas por estarem inválidas.`);
     }
 
