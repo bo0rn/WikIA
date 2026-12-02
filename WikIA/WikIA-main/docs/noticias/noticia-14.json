@@ -1,0 +1,22 @@
+{
+  "id": 14,
+  "cat": "Educação",
+  "t": "Universitarios incorporam IA na rotina academica ",
+  "r": "veja como isso esta ocorrendo:",
+  "imgId": "../css/assets/imagens/Universitarios.PNG",
+  "d": "05:57",
+  "h": "02/12/2026",
+  "paragrafos": [
+    "Universitários já adotam a inteligência artificial para revisar textos, organizar ideias e tirar dúvidas, mas enfrentam incertezas sobre os limites éticos e o risco de acusações de plágio. Diante disso, as novas diretrizes do MEC estabelecem supervisão humana obrigatória e dão prazo de 12 meses para que as instituições de ensino superior definam suas próprias regras e capacitem docentes.",
+    "Avaliação e detectores: Segundo Celso Niskier (relator do CNE), professores podem usar detectores de IA como apoio, mas é proibido reprovar um estudante apenas com base nessas ferramentas; o foco deve ser orientar o uso ético, mantendo a decisão final com o docente.",
+    "Protagonismo intelectual: Especialistas e estudantes entrevistados (de cursos como Medicina e Publicidade) destacam que a IA funciona bem para estruturar rascunhos, nivelar conteúdos e acelerar pesquisas, mas não deve substituir o raciocínio crítico nem gerar textos prontos sem revisão.",
+    "O que é recomendado vs. o que evitar: O texto orienta usar a IA para revisão, tradução, resumo e apoio aos estudos (sempre checando fontes), enquanto alerta contra a entrega de conteúdos como autoria própria, citação de referências inventadas pela ferramenta e terceirização do esforço cognitivo."
+  ],
+  "fontes": [
+      {
+        "titulo": "Universitários incorporam IA à rotina acadêmica, mas ainda enfrentam dúvidas relativas aos limites à tecnologia",
+        "url": "https://oglobo.globo.com/brasil/educacao/noticia/2026/11/30/universitarios-incorporam-ia-a-rotina-academica-mas-ainda-enfrentam-duvidas-relativas-aos-limites-a-tecnologia.ghtml"
+      }
+    ]
+}
+
