@@ -1,12 +1,18 @@
 {
   "id": 33,
-  "cat": "Saúde/ notícias recentes",
-  "t": "",
-  "r": "",
-  "imgId": "",
-  "d": "",
-  "h": "",
+  "cat": "Outros",
+  "t": "Saúde e Einstein desenvolvem IA para identificar doenças de pele no SUS",
+  "r": "Ferramenta chamada de CUTIS-AI auxilia profissionais de saúde; programa ainda está em fase de estudo, mas resultados devem embasar o pedido de regularização na Anvisa",
+  "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/close-up-businessman-analyzing-chart-tablet.jpg?w=1200&h=900&crop=0&quality=90",
+  "d": "09/11/26",
+  "h": "18:42 ",
   "paragrafos": [
-    ""
-  ]
+    "Ferramenta chamada de CUTIS-AI auxilia profissionais de saúde; programa ainda está em fase de estudo, mas resultados devem embasar o pedido de regularização na Anvisa"
+  ],
+  "fontes": [
+      {
+        "titulo": "Saúde e Einstein desenvolvem IA para identificar doenças de pele no SUS",
+        "url": "https://www.cnnbrasil.com.br/saude/saude-e-einstein-desenvolvem-ia-para-identificar-doencas-depele-no-sus/"
+      }
+    ]
 }

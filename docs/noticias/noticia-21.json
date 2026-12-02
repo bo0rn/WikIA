@@ -1,6 +1,6 @@
 {
   "id": 21,
-  "cat": "Regulamentação/ Ética",
+  "cat": "Regulamentação",
   "t": "",
   "r": "",
   "imgId": "",
@@ -8,5 +8,12 @@
   "h": "",
   "paragrafos": [
     ""
-  ]
+  ],
+  "fontes": [
+      {
+        "titulo": "",
+        "url": ""
+      }
+    ]
 }
+

@@ -1,6 +1,6 @@
 {
   "id": 34,
-  "cat": "Saúde/ notícias recentes",
+  "cat": "Outros",
   "t": "",
   "r": "",
   "imgId": "",
@@ -8,5 +8,12 @@
   "h": "08:40",
   "paragrafos": [
     ""
-  ]
+  ],
+  "fontes": [
+      {
+        "titulo": "",
+        "url": ""
+      }
+    ]
 }
+

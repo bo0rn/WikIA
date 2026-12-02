@@ -10,10 +10,9 @@ let NEWS = [];
 // * Categorias que aparecem no menu e nos filtros do portal.
 const CATS = [
   "Tecnologia",
-  "Saúde",
   "Educação",
-  "Negócios",
-  "Ética"
+  "Regulamentação",
+  "Outros",
 ];
 
 // * Atalho para selecionar elementos do HTML pelo seletor CSS.
@@ -80,7 +79,7 @@ async function carregarNoticia(numero) {
       cat: dados.cat,
       t: dados.t,
       r: dados.r,
-      img: img(dados.imgId),
+      img: dados.img || img(dados.imgId),
       d: dados.d,
       h: dados.h,
       conteudoHtml: paragrafos.map(paragrafo => `<p>${paragrafo}</p>`).join(""),
@@ -94,7 +93,7 @@ async function carregarNoticia(numero) {
 
 // ! Carrega as notícias em paralelo e inicializa o portal com os resultados disponíveis.
 async function carregarNoticias() {
-  const totalNoticias = 12;
+  const totalNoticias = 40; // * Ajuste conforme o número de arquivos JSON disponíveis.
   const cats = $("#cats");
   // * Informa ao usuário que os dados da página inicial ainda estão sendo buscados.
   if (cats) cats.innerHTML = '<p role="status">Carregando notícias…</p>';
@@ -204,18 +203,22 @@ function renderArt(id) {
 
   document.title = `${n.t} — WikIA`;
   artigo.innerHTML = `
-    <img src="${n.img}" alt="${n.t}">
-    <div class="body">
+    <div class="article-layout">
+    <img class="article-image" src="${n.img}" alt="${n.t}">
+    <div class="article-content">
       <span class="tag">${n.cat}</span>
       <h1>${n.t}</h1>
       <p class="meta">Por Redação WikIA · ${n.d}, ${n.h}</p>
-      <p><strong>${n.r}</strong></p>
-      ${n.conteudoHtml}
-      <section class="article-sources" aria-labelledby="article-sources-title">
-        <h2 id="article-sources-title">Fontes e referências</h2>
-        <div id="article-sources-list"></div>
-      </section>
+      <p class="article-summary"><strong>${n.r}</strong></p>
+      <div class="article-text">
+        ${n.conteudoHtml}
+      </div>
     </div>
+  </div>
+  <section class="article-sources" aria-labelledby="article-sources-title">
+    <h2 id="article-sources-title">Fontes e referências</h2>
+    <div id="article-sources-list"></div>
+  </section>
   `;
 
   const listaFontes = $("#article-sources-list");
