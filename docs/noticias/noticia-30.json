@@ -1,18 +1,18 @@
 {
   "id": 30,
   "cat": "Regulamentação",
-  "t": "",
-  "r": "",
-  "imgId": "",
-  "d": "",
-  "h": "",
+  "t": "O senador Bernie Sanders declara a inteligência artificial uma 'emergência nacional'",
+  "r": "Sanders alertou que a IA pode custar milhões de empregos, interromper infraestruturas críticas e prejudicar o meio ambiente.",
+  "img": "../css/assets/imagens/senador.webp",
+  "d": "02/12/26",
+  "h": "16h19",
   "paragrafos": [
-    ""
+    "As declarações de Sanders surgem em um momento em que empresas de tecnologia correm para construir data centers e os eleitores reagem negativamente. Os gastos com a construção de data centers nos EUA atingiram uma taxa anualizada de US$ 105 bilhões em outubro, segundo dados do Censo. Uma pesquisa do Gallup publicada em maio revelou que 71% dos americanos se opõem à construção de um data center de IA em suas regiões. Em novembro, os eleitores se mostraram favoráveis ​​a restrições em 46 das 47 propostas de lei locais sobre data centers analisadas pela Redbud Consulting. Sanders afirmou que trabalhará com seus colegas nas próximas semanas para aprovar uma legislação que suspenda o desenvolvimento de inteligência artificial avançada e proíba a superinteligência artificial. 'Precisamos controlar essa tecnologia explosiva e perigosa', disse ele."
   ],
   "fontes": [
       {
-        "titulo": "",
-        "url": ""
+        "titulo": "Sen. Bernie Sanders declares AI a 'national emergency'",
+        "url": "https://finance.yahoo.com/technology/article/sen-bernie-sanders-declares-ai-a-national-emergency-191928806.html"
       }
     ]
 }

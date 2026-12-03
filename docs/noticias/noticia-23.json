@@ -1,18 +1,18 @@
 {
   "id": 23,
   "cat": "Regulamentação",
-  "t": "",
-  "r": "",
-  "imgId": "",
-  "d": "",
-  "h": "",
+  "t": "MEC homologa regras para uso de IA na educação e veta nota automática",
+  "r": "O MEC (Ministério da Educação) homologou diretrizes nacionais para o uso de IA (inteligência artificial) em escolas e universidades, com foco em supervisão humana e proteção de estudantes.",
+  "img": "../css/assets/imagens/IAcelular.webp",
+  "d": "10/10/26",
+  "h": "15h35",
   "paragrafos": [
-    ""
+    "Diretrizes restringem o acesso de crianças às ferramentas de IA nos anos iniciais do ensino fundamental. Na educação infantil e do 1º ao 5º ano, não deve haver uso direto, autônomo ou sem supervisão, e qualquer aplicação precisa ocorrer em atividade planejada e mediada por profissionais."
   ],
   "fontes": [
       {
-        "titulo": "",
-        "url": ""
+        "titulo": "MEC homologa regras para uso de IA na educação e veta nota automática",
+        "url": "https://educacao.uol.com.br/noticias/2026/11/10/mec-homologa-regras-para-uso-de-ia-na-educacao-e-veta-nota-automatica.ghtm"
       }
     ]
 }
