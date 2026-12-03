@@ -64,6 +64,14 @@
 
     <section class="page" id="p-art">
       <div class="accessibility-menu-row">
+        <button class="article-speech-toggle" id="article-speech-toggle" type="button" aria-label="Ler notícia em voz alta" aria-pressed="false" title="Ler notícia em voz alta">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 5 6 9H3v6h3l5 4V5Z"></path>
+            <path d="M15.5 8.5a5 5 0 0 1 0 7"></path>
+            <path d="M19 5a10 10 0 0 1 0 14"></path>
+          </svg>
+        </button>
+        <span class="article-speech-status" id="article-speech-status" role="status" aria-live="polite"></span>
         <div class="accessibility-menu">
           <button class="accessibility-menu-toggle" type="button" aria-label="Abrir controles de acessibilidade" aria-controls="article-accessibility-controls" aria-expanded="false">
             <span aria-hidden="true">☰</span>
@@ -139,5 +147,6 @@
   <script src="./script/script.js"></script>
   <script src="./script/barraPesquisa.js"></script>
   <script src="./script/acessibilidade.js"></script>
+  <script src="./script/leituraAudio.js"></script>
 </body>
 </html>

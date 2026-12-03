@@ -2,17 +2,19 @@
   "id": 7,
   "cat": "Tecnologia",
   "t": "Recém-formados sofrem dificuldade para ingressar no mercado",
-  "r": "",
-  "imgId": "",
-  "d": "",
-  "h": "",
+  "r": "Jovens recém-formados enfrentam alta concorrência, exigência de experiência e menos vagas de entrada, enquanto automação e IA reduzem algumas funções iniciais.",
+  "img": "../css/assets/imagens/noticias/N7T - recemFormados.jpeg",
+  "d": "03/12/2026",
+  "h": "01:26",
   "paragrafos": [
-    ""
+    "Jovens profissionais e recém-formados vêm enfrentando um cenário cada vez mais desafiador para conquistar a primeira oportunidade formal no mercado de trabalho. A transição entre a conclusão dos estudos e o início da trajetória profissional tem sido marcada por forte concorrência, processos seletivos mais exigentes e uma oferta reduzida de vagas voltadas a perfis sem experiência prévia.",
+    "Entre os principais fatores associados à dificuldade estão o cenário econômico, a desaceleração na criação de postos de entrada e a cautela das empresas na contratação de novos colaboradores. A falta de vivência prática exigida por muitos empregadores cria um ciclo difícil de romper para quem acabou de sair da universidade ou do ensino técnico.",
+    "Somam-se a esse quadro as transformações estruturais impulsionadas pela automação e pela inteligência artificial. Funções operacionais, administrativas e de suporte inicial — que historicamente serviam como porta de entrada para os jovens nas organizações — vêm passando por revisões, ampliando a pressão para que os recém-formados busquem qualificação adicional desde o início da carreira."
   ],
   "fontes": [
       {
-        "titulo": "",
-        "url": ""
+        "titulo": "Educa Mais Brasil – Jovens enfrentam dificuldade para entrar no mercado de trabalho",
+        "url": "https://www.educamaisbrasil.com.br/educacao/carreira/jovens-enfrentam-dificuldade-para-entrar-no-mercado-de-trabalho"
       }
     ]
 }

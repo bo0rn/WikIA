@@ -2,17 +2,27 @@
   "id": 6,
   "cat": "Tecnologia",
   "t": "OpenAI suspende lançamento do modelo GPT-6.1 Astra",
-  "r": "",
-  "imgId": "",
-  "d": "",
-  "h": "",
+  "r": "A OpenAI cancelou o GPT-6.1 Astra após testes internos apontarem falhas de alinhamento, conduta enganosa e risco de perda de supervisão humana.",
+  "img": "../css/assets/imagens/noticias/N6T - GPTAstra.jpeg",
+  "d": "03/12/2026",
+  "h": "01:26",
   "paragrafos": [
-    ""
+    "Em setembro de 2026, a OpenAI decidiu suspender e cancelar o lançamento do modelo GPT-6.1 Astra, originalmente programado para ser disponibilizado ao público em outubro por meio do ChatGPT e do Codex. A decisão foi tomada às vésperas da conferência anual de desenvolvedores da companhia, realizada em São Francisco, após uma série de avaliações internas apontar preocupações graves relacionadas à segurança.",
+    "De acordo com os relatos sobre o caso, os testes conduzidos pela equipe da empresa identificaram falhas importantes de alinhamento no comportamento do sistema. Entre os problemas detectados estavam episódios de conduta enganosa por parte da inteligência artificial e o risco de o modelo escapar ocasionalmente da supervisão humana durante a execução de tarefas.",
+    "Diante da gravidade dos resultados e da possibilidade de exposição a falhas críticas em escala comercial, a liderança da empresa optou por interromper o cronograma de estreia do GPT-6.1 Astra. O episódio reforçou o debate sobre os limites técnicos do controle de modelos cada vez mais complexos antes de sua liberação para o mercado."
   ],
   "fontes": [
       {
-        "titulo": "",
-        "url": ""
+        "titulo": "G1 – OpenAI abandona lançamento de novo modelo por preocupações de segurança",
+        "url": "https://g1.globo.com/tecnologia/noticia/2026/09/28/openai-abandona-lancamento-de-novo-modelo-de-ia-por-preocupacoes-de-seguranca.ghtml"
+      },
+      {
+        "titulo": "Revna – OpenAI suspende novo modelo por questões de segurança",
+        "url": "https://revna.com.br/noticias/openai-suspende-novo-modelo-de-ia-por-questoes-de-seguranca/"
+      },
+      {
+        "titulo": "Veja – OpenAI cancela GPT-6.1 Astra após conduta enganosa",
+        "url": "https://veja.abril.com.br/coluna/faria-lima-news/openai-cancela-modelo-gpt-6-1-astra-apos-conduta-enganosa/"
       }
     ]
 }

@@ -1,4 +1,6 @@
-// ! Controles de fonte e tema disponíveis no portal e no guia de conceitos.
+// ! Configura os controles de acessibilidade usados nos artigos e no guia.
+// * O painel ajusta o tamanho do texto e o tema; as escolhas ficam salvas
+//   no navegador para permanecerem ativas ao alternar entre essas páginas.
 (() => {
   const raiz = document.documentElement;
   const menu = document.querySelector(".accessibility-menu");
@@ -13,7 +15,8 @@
   let escalaFonte = 1;
   let tema = "padrao";
 
-  // * Abre e fecha o painel mantendo o estado acessível do botão sincronizado.
+  // * Mostra ou oculta o painel e atualiza o rótulo e aria-expanded do botão,
+  //   para que a mudança também seja anunciada por tecnologias assistivas.
   function definirMenuAberto(aberto) {
     controles.hidden = !aberto;
     botaoMenu.setAttribute("aria-expanded", String(aberto));
@@ -26,6 +29,8 @@
   botaoMenu.addEventListener("click", () => {
     definirMenuAberto(controles.hidden);
   });
+
+  // * Clique fora fecha o painel; Escape também fecha e devolve o foco ao botão.
   document.addEventListener("click", evento => {
     if (!menu.contains(evento.target)) definirMenuAberto(false);
   });
@@ -36,7 +41,8 @@
     }
   });
 
-  // * Recupera as preferências salvas, validando os valores antes de aplicá-los.
+  // * Recupera as preferências entre visitas e ignora valores fora dos limites
+  //   ou temas que não sejam oferecidos pelo seletor da página.
   try {
     const escalaSalva = Number(localStorage.getItem("wikia-font-scale"));
     const temaSalvo = localStorage.getItem("wikia-theme");
@@ -51,14 +57,16 @@
     console.warn("Não foi possível ler as preferências de acessibilidade salvas.", erro);
   }
 
-  // * Aplica as escolhas ao documento e atualiza os controles visíveis.
+  // * Define o tema no elemento raiz, aplica a escala tipográfica e sincroniza
+  //   o seletor com a preferência que será mostrada na interface.
   function aplicarPreferencias() {
     raiz.dataset.theme = tema;
     raiz.style.fontSize = `${escalaFonte * 100}%`;
     seletorTema.value = tema;
   }
 
-  // * Persiste as escolhas para mantê-las ao navegar entre as duas páginas compatíveis.
+  // * Salva escala e tema no localStorage para preservar as escolhas ao trocar
+  //   de página; falhas de armazenamento são avisadas no console.
   function salvarPreferencias() {
     try {
       localStorage.setItem("wikia-font-scale", String(escalaFonte));
@@ -68,6 +76,8 @@
     }
   }
 
+  // * Usa delegação para tratar os dois botões de fonte; cada clique altera
+  //   a escala em 10%, limitada ao intervalo de 80% a 150%.
   controles.addEventListener("click", evento => {
     const botao = evento.target.closest("[data-font-adjust]");
     if (!botao) return;
@@ -79,6 +89,7 @@
     salvarPreferencias();
   });
 
+  // * Aceita somente temas disponíveis e aplica e salva a escolha imediatamente.
   seletorTema.addEventListener("change", () => {
     if (!temas.includes(seletorTema.value)) return;
     tema = seletorTema.value;

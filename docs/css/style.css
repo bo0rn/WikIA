@@ -33,6 +33,7 @@ img {
     --card: #141f3d;
     --line: #334367;
     --accent: #895cf3;
+    --accent-foreground: #ffffff;
     --accent2: #274883;
     --accent-light: #c3adff;
 }
@@ -59,6 +60,7 @@ img {
     --card: #000000;
     --line: #ffffff;
     --accent: #ffff00;
+    --accent-foreground: #000000;
     --accent2: #333333;
     --accent-light: #ffff00;
 }
@@ -162,7 +164,7 @@ nav a.active {
     align-items: center;
     gap: 6px;
     background-color: var(--accent);
-    color: #fff;
+    color: var(--accent-foreground);
     border: 0;
     padding: 10px 16px;
     border-radius: 6px;
@@ -269,7 +271,7 @@ main {
 .tag {
     display: inline-block;
     background-color: var(--accent);
-    color: #fff;
+    color: var(--accent-foreground);
     font-size: .75rem;
     font-weight: 700;
     text-transform: uppercase;
@@ -470,7 +472,7 @@ main {
     height: 32px;
     justify-content: center;
     background-color: var(--accent);
-    color: #ffffff;
+    color: var(--accent-foreground);
     border-radius: 50%;
     box-shadow: 0 5px 16px rgba(137, 92, 243, 0.38);
     animation: searchIconFocus 0.38s cubic-bezier(0.22, 1, 0.36, 1);
@@ -642,24 +644,62 @@ main {
     margin-bottom: 12px;
 }
 
-/* Guia de conceitos */
-.concepts-hero h1 {
-    font-size: clamp(2rem, 4vw, 2.6rem);
+/* ! Guia de conceitos: hierarquia e leitura do conteúdo. */
+.concepts {
+    max-width: 1040px;
 }
 
-.concepts-hero p,
+.concepts-page .accessibility-menu-row {
+    margin: 10px auto 18px;
+}
+
+.concepts-hero {
+    margin: 8px 0 42px;
+    padding: 18px 0 30px;
+    border-bottom: 1px solid var(--line);
+}
+
+.concepts-hero h1 {
+    max-width: 780px;
+    margin: 8px 0 14px;
+    font-size: clamp(2rem, 4vw, 2.7rem);
+    letter-spacing: -.035em;
+}
+
+.concepts-hero p {
+    max-width: 68ch;
+    margin-bottom: 22px;
+    color: var(--muted);
+}
+
 .concept-section p,
-.concept-section li {
-    font-size: 1.08rem;
-    line-height: 1.8;
+.concept-section li,
+.concepts-hero p {
+    font-size: 1.04rem;
+    line-height: 1.75;
 }
 
 .concept-section {
-    margin-bottom: 30px;
+    margin-bottom: 50px;
 }
 
 .concept-section .section-title {
-    margin-bottom: 22px;
+    margin: 0 0 22px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+}
+
+.concept-section .section-title h2 {
+    font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+}
+
+.concept-section > p {
+    max-width: 78ch;
+}
+
+.concept-section h3 {
+    margin: 28px 0 14px;
+    font-size: 1.2rem;
 }
 
 .concept-section p,
@@ -667,26 +707,180 @@ main {
     margin-bottom: 18px;
 }
 
-.concept-section h3 {
-    margin: 28px 0 16px;
+.concept-section ul,
+.concept-section ol {
+    padding-left: 1.35rem;
 }
 
-.concept-timeline article,
+.concept-section li::marker {
+    color: var(--accent-light);
+}
+
+.concept-section .concept-note,
+.concept-section .concept-footnote {
+    padding: 12px 0 12px 16px;
+    border-left: 3px solid var(--accent);
+}
+
+.concept-section .concept-footnote {
+    color: var(--muted);
+    font-size: .96rem;
+}
+
+.concept-panel,
 .concept-use-card,
-.concept-columns article {
-    margin-bottom: 20px;
+.concept-prompt {
+    padding: 0;
+}
+
+.concept-columns,
+.concept-use-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 18px;
+}
+
+.concept-columns .concept-panel {
+    margin: 0;
+}
+
+.concept-panel-positive {
+    border-top: 2px solid var(--accent);
+    padding-top: 16px;
+}
+
+.concept-panel-caution {
+    border-top: 2px solid var(--line);
+    padding-top: 16px;
+}
+
+.concept-panel h3,
+.concept-use-card h3,
+.concept-prompt h3 {
+    margin-top: 8px;
+}
+
+/* * Apresenta os marcos históricos em uma linha vertical, sem cartões. */
+.concept-timeline {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    max-width: 860px;
+    margin: 24px auto;
+}
+
+.concept-timeline article {
+    margin-bottom: 0;
+    position: relative;
+    padding: 8px 0 8px 16px;
+    border-left: 2px solid var(--line);
+}
+
+.concept-timeline article::before {
+    position: absolute;
+    top: 14px;
+    left: -5px;
+    width: 8px;
+    height: 8px;
+    background: var(--accent);
+    border-radius: 50%;
+    content: "";
+}
+
+.concept-timeline article h3 {
+    margin: 12px 0 8px;
+    font-size: 1.08rem;
+}
+
+.concept-timeline article p,
+.concept-columns li,
+.concept-use-card p {
+    margin-bottom: 0;
+}
+
+.timeline-date {
+    display: inline-block;
+    color: var(--accent-light);
+    font-size: .82rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.concept-use-card {
+    margin: 0;
+    padding: 18px 0;
+    border-top: 1px solid var(--line);
+}
+
+.concept-use-card > span {
+    display: inline-block;
+    color: var(--accent-light);
+    font-size: .9rem;
+    font-weight: 700;
+}
+
+.concept-use-card h3 {
+    margin: 14px 0 10px;
+}
+
+.concept-prompt {
+    margin: 24px 0;
+    padding-left: 18px;
+    border-left: 2px solid var(--accent);
+}
+
+.concept-prompt blockquote {
+    color: var(--muted);
+    line-height: 1.75;
+}
+
+/* * Separa as referências por linhas para manter a página leve. */
+.concept-sources ul {
+    display: grid;
+    gap: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.concept-sources a {
+    color: var(--accent-light);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.concept-sources li {
+    margin: 0;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.concept-sources a:hover {
+    text-decoration-thickness: 2px;
 }
 
 @media (max-width: 600px) {
+    .concepts-hero {
+        margin-bottom: 38px;
+    }
+
     .concepts-hero p,
     .concept-section p,
     .concept-section li {
-        font-size: 1.02rem;
+        font-size: 1rem;
     }
 
     .concept-section {
-        margin-bottom: 24px;
+        margin-bottom: 38px;
     }
+
+    .concept-columns,
+    .concept-use-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
 }
 
 /* ===== 6. RODAPÉ ===== */
@@ -778,16 +972,58 @@ footer {
 
 
 /* =================================
-   MENU DE ACESSIBILIDADE
+   MENU DE ACESSIBILIDADE E LEITURA EM VOZ ALTA
 ================================= */
 
 .accessibility-menu-row {
     display: flex;
     justify-content: flex-end;
     align-items: center;
+    gap: 10px;
     width: 100%;
     margin: 20px 0;
-    margin-left: 331px;
+}
+
+/* ! Leitura em voz alta: controle visual e retorno acessível. */
+.article-speech-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--card);
+    color: var(--fg);
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.article-speech-toggle:hover,
+.article-speech-toggle[aria-pressed="true"] {
+    background: var(--accent);
+    color: var(--accent-foreground);
+    border-color: var(--accent);
+}
+
+.article-speech-toggle:disabled {
+    cursor: not-allowed;
+    opacity: .6;
+}
+
+/* * Oculta o aviso visualmente, mas mantém as atualizações disponíveis para leitores de tela. */
+.article-speech-status {
+    position: absolute;
+    top: 1px;
+    left: 1px;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
 
 .accessibility-menu {
@@ -812,7 +1048,7 @@ footer {
 
 .accessibility-menu-toggle:hover {
     background: var(--accent);
-    color: #fff;
+    color: var(--accent-foreground);
     border-color: var(--accent);
     transform: translateY(-2px);
 }
@@ -822,7 +1058,7 @@ footer {
     position: absolute;
     top: calc(100% + 12px);
     right: 0;
-    z-index: 100;
+    z-index: 40;
     width: 230px;
     padding: 20px;
     background: var(--card);
@@ -859,7 +1095,7 @@ footer {
 
 .accessibility-font-controls button:hover {
     background: var(--accent);
-    color: #fff;
+    color: var(--accent-foreground);
     border-color: var(--accent);
 }
 
@@ -1699,17 +1935,24 @@ img {
         flex: 0 0 42px;
         margin-left: 0;
         overflow: hidden;
-        transition: width .32s ease, max-width .32s ease, flex-basis .32s ease;
+        transition: width .32s ease, max-width .32s ease, flex-basis .32s ease, transform .28s ease;
     }
 
     header.site .input-container.expanded {
-        width: calc(100vw - 178px);
-        min-width: 42px;
-        max-width: calc(100vw - 178px);
-        flex: 0 1 calc(100vw - 178px);
+        position: absolute;
+        top: calc(100% + 6px);
+        right: 14px;
+        z-index: 60;
+        width: min(460px, calc(100vw - 28px));
+        min-width: 0;
+        max-width: calc(100vw - 28px);
+        height: 48px;
+        flex: 0 1 auto;
         background: #101b3b;
         border: 1px solid #465780;
         border-radius: 25px;
+        box-shadow: 0 10px 24px rgba(0, 0, 0, .28);
+        animation: mobileSearchDrop .28s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
 
     header.site .input-field {
@@ -1718,7 +1961,7 @@ img {
         top: 0;
         right: 0;
         width: calc(100% - 42px);
-        height: 42px;
+        height: 48px;
         padding: 10px 10px 10px 0;
         border: 0;
         border-radius: 25px;
@@ -1753,12 +1996,28 @@ img {
         animation: searchIconFocus .38s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
+    @keyframes mobileSearchDrop {
+        from {
+            opacity: 0;
+            transform: translateY(-8px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
     header.site .input-container:focus-within .input-icon {
         left: 0;
         width: 42px;
         height: 42px;
         background: var(--accent);
-        color: #ffffff;
+        color: var(--accent-foreground);
+    }
+
+    header.site .input-container.expanded .input-icon,
+    header.site .input-container:focus-within .input-icon {
+        background: radial-gradient(circle, var(--accent) 0 17px, transparent 17.5px);
     }
 
     header.site .input-container.expanded .input-field:focus {
