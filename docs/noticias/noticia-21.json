@@ -1,18 +1,18 @@
 {
   "id": 21,
   "cat": "Regulamentação",
-  "t": "",
-  "r": "",
-  "imgId": "",
-  "d": "",
-  "h": "",
+  "t": "O chefe do UNICEF alerta para os riscos da IA ​​para as crianças e pede regulamentação.",
+  "r": "O chefe da agência da ONU para a infância alertou na terça-feira sobre os profundos perigos da exposição não regulamentada de crianças à inteligência artificial, pedindo aos governos que intensifiquem a regulamentação.",
+  "img": "../css/assets/imagens/Unicefimg.webp",
+  "d": "01/12/26",
+  "h": "14h09",
   "paragrafos": [
-    ""
+    "Precisamos entender quais são os riscos e não podemos simplesmente fechar os olhos para eles e esperar, disse a diretora executiva do UNICEF, Catherine Russell, em entrevista na conferência Reuters NEXT em Nova York"
   ],
   "fontes": [
       {
-        "titulo": "",
-        "url": ""
+        "titulo": "UNICEF alerta para os riscos da IA e pede regulamentação",
+        "url": "https://www.reuters.com/business/media-telecom/unicef-chief-warns-ai-risks-children-calls-regulation-2026-12-01"
       }
     ]
 }
