@@ -1,18 +1,25 @@
 {
   "id": 1,
   "cat": "Tecnologia",
-  "t": "",
-  "r": "",
-  "imgId": "",
-  "d": "",
-  "h": "",
+  "t": "Como funciona e aprende a IA?",
+  "r": "Entenda como a inteligência artificial funciona e como ela aprende com os dados.",
+  "img": "../css/assets/imagens/funcionaIA.avif",
+  "d": "02/12/2026",
+  "h": "02:13",
   "paragrafos": [
-    ""
+    "A inteligência artificial funciona por meio da <strong>integração entre algoritmos, dados, modelos matemáticos, probabilidades e poder computacional</strong>. Na prática, os algoritmos atuam como conjuntos de regras e instruções lógicas que orientam a máquina a processar e combinar grandes volumes de informações. Ao cruzar esses dados, os sistemas conseguem identificar relações, reconhecer e reproduzir padrões ao se adaptar a novas situações e realizar a execução de tarefas na tomada de decisões e na previsão de resultados.",
+    "O aprendizado desses sistemas acontece principalmente por meio do <strong>Machine Learning</strong>, ou aprendizado de máquina. Esse processo automatizado permite que a tecnologia evolua e ganhe eficiência ao longo do tempo a partir de dados e experiências prévias, sem a necessidade de intervenção humana constante para programar cada nova resposta. Quanto mais informações o sistema analisa, mais refinada se torna sua capacidade de reconhecer padrões e oferecer respostas precisas, algo presente no cotidiano em mecanismos de pesquisa e sistemas de recomendação.",
+    "Dentro desse campo, destaca-se o <strong>Deep Learning</strong>, ou aprendizado profundo, que é um subcampo específico do Machine Learning voltado para problemas mais complexos. Enquanto o aprendizado de máquina tradicional já lida com a análise de dados e padrões, o Deep Learning utiliza arquiteturas com múltiplas camadas de processamento para interpretar informações mais sofisticadas, permitindo avanços em áreas como o reconhecimento de imagens e o processamento de linguagem natural, usado na compreensão e geração de textos e comandos de voz.",
+    "Essas camadas fazem parte do que se chama de rede neural artificial. Uma rede neural é estruturada por várias camadas de neurônios artificiais, também conhecidos como nós, que funcionam conectados entre si para receber, processar e transmitir dados. Essa organização busca emular o funcionamento do cérebro humano na forma como as informações são conectadas e filtradas. No entanto, isso não significa que a máquina possua consciência ou pensamento próprio: ela apenas simula o raciocínio humano por meio de cálculos, dados, algoritmos e probabilidades para chegar ao resultado mais adequado."
   ],
   "fontes": [
       {
-        "titulo": "",
-        "url": ""
+        "titulo": "Wix Blog – Inteligência Artificial: o que é, como funciona e exemplos",
+        "url": "https://pt.wix.com/blog/inteligencia-artificial?utm_source=google&utm_medium=cpc&utm_campaign=21305666307^192967440422^search%20-%20lang&experiment_id=^a^806083744687^&gad_source=1&gad_campaignid=21305666307&gclid=Cj0KCQiA_bnYBhDcARIsANd3ZIov3lpiY2IgcyxzVJmXhgWxUpXIA06dBbiu79GY6Pq98mnySRY1zoAaAtoSEALw_wcB"
+      },
+      {
+        "titulo": "Brasil Escola (UOL) – Inteligência Artificial",
+        "url": "https://brasilescola.uol.com.br/informatica/inteligencia-artificial.htm"
       }
-    ]
+  ]
 }

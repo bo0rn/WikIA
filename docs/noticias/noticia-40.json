@@ -1,18 +1,18 @@
 {
   "id": 40,
   "cat": "Outros",
-  "t": "",
+  "t": "Pesquisa aponta interesse de pacientes com diabetes no uso de IA para monitorar a glicose",
   "r": "",
-  "imgId": "",
-  "d": "",
-  "h": "",
+  "img": "https://i.metroimg.com/evdEgMJ7pzwIj9sZ1A06YxR45mLZ6nDiNU2hZHMA2Q8/w:1200/q:85/f:webp/plain/https://images.metroimg.com/2026/02/glicose.jpg",
+  "d": "28/11/2026",
+  "h": "14:16",
   "paragrafos": [
-    ""
+    "Uma pesquisa realizada pela consultoria Global Wellness Institute (GWI), a pedido da Roche Diagnóstica, revelou que 79% dos brasileiros com diabetes utilizariam ferramentas de inteligência artificial capazes de prever alterações nos níveis de glicose antes que aconteçam. O levantamento, realizado com 260 pacientes no Brasil, também apontou que 70% dos entrevistados sentem que a doença afeta significativamente sua saúde mental, enquanto 57% relatam prejuízos na qualidade do sono. Entre os recursos mais desejados está a previsão de oscilações da glicose, que poderia ajudar a reduzir imprevistos e proporcionar maior controle da rotina. Entretanto, a pesquisa avalia as expectativas dos pacientes, não comprovando que essas ferramentas já sejam capazes de prevenir complicações ou melhorar o tratamento."
   ],
   "fontes": [
       {
-        "titulo": "",
-        "url": ""
+        "titulo": "79% dos brasileiros com diabetes usariam IA para controlar a doença",
+        "url": "https://www.metropoles.com/saude/79-dos-brasileiros-com-diabetes-usariam-ia-para-controlar-a-doenca"
       }
     ]
 }

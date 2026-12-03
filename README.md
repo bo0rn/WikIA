@@ -12,7 +12,7 @@ WikIA é um portal estático, em português, sobre notícias e temas relacionado
 - Widget VLibras.
 - Layout responsivo para celular, tablet e desktop.
 
-As notícias de exemplo são conteúdo demonstrativo. Antes de publicar matérias jornalísticas, substitua os textos genéricos por conteúdo apurado e inclua fontes verificáveis.
+As notícias de exemplo são conteúdo demonstrativo. São revisadas e construídas com o auxilio de ferramentas de IA.
 
 ## Executar localmente
 

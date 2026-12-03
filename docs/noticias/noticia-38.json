@@ -1,18 +1,18 @@
 {
   "id": 38,
   "cat": "Outros",
-  "t": "",
+  "t": "Pesquisa revela que apenas 19% dos profissionais brasileiros se sentem preparados para utilizar IA",
   "r": "",
-  "imgId": "",
-  "d": "",
-  "h": "",
+  "img": "https://images.educamaisbrasil.com.br/content/noticias/apenas-2-em-cada-10-profissionais-estao-prontos-para-usar-ia_g.jpg",
+  "d": "01/12/2026",
+  "h": "22:25",
   "paragrafos": [
-    ""
+    "Uma pesquisa realizada pela Serasa Experian revelou que apenas 19,3% dos profissionais brasileiros se consideram preparados para utilizar inteligência artificial no ambiente de trabalho, enquanto 60,5% afirmam estar parcialmente preparados. O levantamento também aponta que 80% das empresas brasileiras já utilizam a tecnologia, evidenciando uma diferença entre sua adoção pelas organizações e a capacitação dos funcionários. A Geração Z apresenta o maior nível de preparo, com 22,8% dos profissionais aptos a utilizar IA. Entre os benefícios percebidos, destacam-se o aumento da produtividade, a redução de tarefas repetitivas e a possibilidade de dedicar mais tempo a atividades criativas e estratégicas. Diante desse cenário, a pesquisa reforça a importância de cursos, treinamentos e qualificação profissional para acompanhar os avanços tecnológicos."
   ],
   "fontes": [
       {
-        "titulo": "",
-        "url": ""
+        "titulo": "Apenas 2 em cada 10 profissionais estão prontos para usar IA",
+        "url": "https://www.educamaisbrasil.com.br/educacao/noticias/apenas-2-em-cada-10-profissionais-estao-prontos-para-usar-ia"
       }
     ]
 }

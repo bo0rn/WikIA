@@ -1,19 +1,34 @@
 {
   "id": 3,
   "cat": "Tecnologia",
-  "t": "",
-  "r": "",
-  "imgId": "",
-  "d": "",
-  "h": "",
+  "t": "A disputa pela liderança na corrida da inteligência artificial",
+  "r": "Gigantes de tecnologia e startups disputam a liderança em IA, equilibrando investimentos bilionários, eficiência dos modelos e pressão por retornos financeiros.",
+  "img": "../css/assets/imagens/corridaIA.jpg",
+  "d": "02/12/2026",
+  "h": "03:06",
   "paragrafos": [
-    ""
+    "A corrida global pelo protagonismo no setor de inteligência artificial entrou em uma fase decisiva, marcada pela disputa acirrada entre grandes corporações de tecnologia e startups bilionárias para garantir o pódio da inovação. Enquanto empresas como a Anthropic avançam em movimentos estratégicos de mercado — incluindo discussões em torno de uma possível abertura de capital (IPO) para ampliar sua capacidade de competição —, o cenário revela uma divisão clara entre estratégias baseadas em aportes financeiros bilionários e a busca por maior eficiência tecnológica.",
+    "De acordo com análises publicadas pela Forbes Brasil e pela Exame, a disputa pelo topo não se resume mais apenas a quem concentra o maior volume de capital ou poder computacional, mas também a quem consegue desenvolver <strong>modelos mais eficientes</strong> e capazes de aprender de maneira mais próxima ao raciocínio humano. Esse embate pressiona as gigantes do setor a acelerar lançamentos e aprimorar suas arquiteturas para não perder espaço diante de concorrentes cada vez mais ágeis.",
+    "Ao mesmo tempo, a escalada nos investimentos começa a despertar sinais de alerta no mercado financeiro. Segundo levantamento da CNN Brasil, o ritmo acelerado de gastos das corporações na corrida pela inteligência artificial tem aumentado a cautela entre investidores, que passam a cobrar <strong>retornos financeiros mais concretos</strong> diante do volume expressivo de recursos aplicados em infraestrutura e desenvolvimento.",
+    "Essa tensão também é apontada por análises críticas do setor, como destaca o portal Outras Palavras, que chama atenção para os riscos de uma corrida corporativa guiada pela urgência competitiva e pela busca por hegemonia tecnológica, muitas vezes à frente de uma avaliação mais cautelosa sobre sustentabilidade econômica e impactos estruturais. Assim, a batalha pelo pódio da inteligência artificial se desenha hoje tanto nos laboratórios de pesquisa quanto no equilíbrio entre <strong>ambição tecnológica e viabilidade financeira</strong>."
   ],
   "fontes": [
-      {
-        "titulo": "",
-        "url": ""
-      }
-    ]
+    {
+      "titulo": "Exame – IPO da Anthropic, concorrência e o futuro da IA",
+      "url": "https://exame.com/inteligencia-artificial/ipo-anthropic-concorrencia-futuro-ia/"
+    },
+    {
+      "titulo": "Forbes Brasil – Bilhões vs. eficiência: a corrida para criar IAs que aprendem como humanos",
+      "url": "https://forbes.com.br/forbes-tech/2026/03/bilhoes-vs-eficiencia-a-corrida-para-criar-ias-que-aprendem-como-humanos/"
+    },
+    {
+      "titulo": "Outras Palavras – A insensatez das corporações na corrida das IAs",
+      "url": "https://outraspalavras.net/tecnologiaemdisputa/a-insensatez-das-corporacoes-na-corrida-das-ias/"
+    },
+    {
+      "titulo": "CNN Brasil – Corrida por IA aumenta cautela entre investidores",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/corrida-por-ia-aumenta-cautela-entre-investidores/"
+    }
+  ]
 }
 

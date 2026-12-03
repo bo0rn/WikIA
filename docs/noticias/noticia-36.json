@@ -1,18 +1,18 @@
 {
   "id": 36,
   "cat": "Outros",
-  "t": "",
+  "t": "Inteligência artificial transforma hábitos de consumo e desafia estratégias das marcas",
   "r": "",
-  "imgId": "",
-  "d": "",
-  "h": "",
+  "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Carla-Talk.jpg?w=1200&h=900&crop=0&quality=90",
+  "d": "01/12/2026",
+  "h": "20:21",
   "paragrafos": [
-    ""
+    "A inteligência artificial vem se tornando uma importante conselheira de compras, influenciando as escolhas dos consumidores e a maneira como as marcas se relacionam com o público. Segundo a pesquisa “IA na Vida Real”, realizada pela consultoria Talk, com apoio do inovabra, 84% dos entrevistados já utilizaram ferramentas de IA para pesquisar produtos. Esse cenário também permite que consumidores criem conteúdos publicitários com a tecnologia, tornando a comunicação das marcas menos previsível. No ambiente profissional, outro desafio é o uso de ferramentas pessoais de IA pelos funcionários sem conhecimento das empresas, prática conhecida como Shadow AI. O estudo também aponta preocupações relacionadas à privacidade, à desinformação, à autoria de conteúdos e à dependência tecnológica, reforçando a necessidade de maior regulamentação e segurança no uso da inteligência artificial."
   ],
   "fontes": [
       {
-        "titulo": "",
-        "url": ""
+        "titulo": "IA vira conselheira de compras: marcas passam a disputar narrativa com fãs",
+        "url": "https://www.cnnbrasil.com.br/valor-de-marca/ia-vira-conselheira-de-compras-marcas-passam-a-disputar-narrativa-com-fas/"
       }
     ]
 }

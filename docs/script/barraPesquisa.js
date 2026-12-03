@@ -1,5 +1,47 @@
 // ! Busca o ID da input da barra de pesquisa no index.html
 const searchInput = document.getElementById('searchInput');
+const searchContainer = searchInput.closest('.input-container');
+const searchToggle = searchContainer.querySelector('.input-icon');
+const mobileSearch = window.matchMedia('(max-width: 768px)');
+
+function setMobileSearchOpen(open, focusInput = false) {
+    const isMobile = mobileSearch.matches;
+    searchContainer.classList.toggle('expanded', isMobile && open);
+    searchToggle.setAttribute('aria-expanded', String(!isMobile || open));
+    searchToggle.setAttribute(
+        'aria-label',
+        isMobile ? (open ? 'Fechar pesquisa' : 'Abrir pesquisa') : 'Pesquisar'
+    );
+
+    if (focusInput) searchInput.focus();
+}
+
+setMobileSearchOpen(false);
+
+searchToggle.addEventListener('click', () => {
+    if (!mobileSearch.matches) {
+        searchInput.focus();
+        return;
+    }
+
+    const open = !searchContainer.classList.contains('expanded');
+    setMobileSearchOpen(open, open);
+});
+
+document.addEventListener('click', event => {
+    if (mobileSearch.matches && !searchContainer.contains(event.target)) {
+        setMobileSearchOpen(false);
+    }
+});
+
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && searchContainer.classList.contains('expanded')) {
+        setMobileSearchOpen(false);
+        searchToggle.focus();
+    }
+});
+
+mobileSearch.addEventListener('change', () => setMobileSearchOpen(false));
 
 // * Função para normalizar o texto, removendo acentos e convertendo para minúsculas
 const normalizar = texto =>

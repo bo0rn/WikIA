@@ -27,6 +27,7 @@ img {
 :root,
 :root[data-theme="padrao"] {
     --bg: #090f24;
+    --footer-bg: #070b18;
     --fg: #f3f5ff;
     --muted: #b5c0dc;
     --card: #141f3d;
@@ -39,6 +40,7 @@ img {
 /* TEMA CLARO */
 :root[data-theme="claro"] {
     --bg: #f4f6fc;
+    --footer-bg: #e8edf7;
     --fg: #202944;
     --muted: #64708a;
     --card: #ffffff;
@@ -51,6 +53,7 @@ img {
 /* TEMA ESCURO DE ALTO CONTRASTE */
 :root[data-theme="alto-contraste"] {
     --bg: #000000;
+    --footer-bg: #000000;
     --fg: #ffffff;
     --muted: #eeeeee;
     --card: #000000;
@@ -83,7 +86,7 @@ footer,
 
 /*----- Tipografia -----*/
 h1, h2, h3 {
-    font-family: Fraunces, Georgia, serif;
+    font-family: Arial, Helvetica, sans-serif;
     line-height: 1.15;
 }
 
@@ -449,9 +452,12 @@ main {
     display: flex;
     align-items: center;
     justify-content: center;
+    padding: 0;
+    border: 0;
+    background: transparent;
     color: #a9b6d5;
     border-radius: 50%;
-    pointer-events: none;
+    cursor: pointer;
     transition:
         background-color 0.28s ease,
         color 0.28s ease,
@@ -483,7 +489,8 @@ main {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .input-container:focus-within .input-icon {
+    .input-container:focus-within .input-icon,
+    .input-container.expanded .input-icon {
         animation: none;
         transform: none;
     }
@@ -532,6 +539,16 @@ main {
     font-size: clamp(1.8rem, 3vw, 2.6rem);
     line-height: 1.2;
     margin: 16px 0;
+}
+
+/* Subtítulos separam visualmente as seções do artigo. */
+.article-layout .article-content h2 {
+    clear: both;
+    margin: 44px 0 26px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+    line-height: 1.3;
 }
 
 /* Resumo */
@@ -625,6 +642,52 @@ main {
     margin-bottom: 12px;
 }
 
+/* Guia de conceitos */
+.concepts-hero h1 {
+    font-size: clamp(2rem, 4vw, 2.6rem);
+}
+
+.concepts-hero p,
+.concept-section p,
+.concept-section li {
+    font-size: 1.08rem;
+    line-height: 1.8;
+}
+
+.concept-section {
+    margin-bottom: 30px;
+}
+
+.concept-section .section-title {
+    margin-bottom: 22px;
+}
+
+.concept-section p,
+.concept-section li {
+    margin-bottom: 18px;
+}
+
+.concept-section h3 {
+    margin: 28px 0 16px;
+}
+
+.concept-timeline article,
+.concept-use-card,
+.concept-columns article {
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+    .concepts-hero p,
+    .concept-section p,
+    .concept-section li {
+        font-size: 1.02rem;
+    }
+
+    .concept-section {
+        margin-bottom: 24px;
+    }
+}
 
 /* ===== 6. RODAPÉ ===== */
 
@@ -632,15 +695,16 @@ main {
 /* FOOTER */
 footer {
     width: 100%;
-    background-color: var(--bg);
+    background-color: var(--footer-bg);
     border-top: 1px solid var(--line);
     margin-top: 60px;
 }
 
-footer .wrap {
+.footer-content {
+    width: min(calc(100% - 32px), 1200px);
     max-width: 1200px;
     margin: 0 auto;
-    padding: 45px 30px 20px;
+    padding: 45px 0 20px;
 }
 
 /* Parte principal */
@@ -649,7 +713,7 @@ footer .wrap {
     grid-template-columns: 1.5fr 1fr 1.3fr;
     gap: 50px;
     padding-bottom: 35px;
-    background-color: var(--bg);
+    background-color: transparent;
 }
 
 /* Identidade do portal */
@@ -657,13 +721,9 @@ footer .wrap {
     color: var(--accent-light);
     font-size: 1.7rem;
     margin-bottom: 12px;
-    margin-top: 15px;
-    margin-left: 80px;
+    margin-top: 0;
 }
 
-.footer-brand p {
-    margin-left: 80px;
-}
 .footer-accessibility p {
     color: var(--muted);
     font-size: 0.95rem;
@@ -677,8 +737,7 @@ footer .wrap {
     color: var(--fg);
     font-size: 1rem;
     margin-bottom: 16px;
-    margin-top: 15px;
-    margin-top: 15px;
+    margin-top: 0;
 }
 
 /* Links */
@@ -708,15 +767,13 @@ footer .wrap {
     gap: 15px;
     border-top: 1px solid var(--line);
     padding-top: 20px;
-    background-color: var(--bg);
+    background-color: transparent;
 }
 
 .footer-bottom p,
 .footer-bottom span {
     color: var(--muted);
     font-size: 0.82rem;
-    margin-left: 80px;
-    margin-right: 80px;
 }
 
 
@@ -850,5 +907,990 @@ footer .wrap {
         width: 100%;
         height: auto;
         margin: 0 0 24px;
+    }
+}
+
+
+/* =====================================================
+   8. RESPONSIVIDADE COMPLETA — IA EM FOCO
+   Celulares, tablets, notebooks e computadores
+===================================================== */
+
+/* Evita problemas de largura e rolagem horizontal */
+html {
+    width: 100%;
+    overflow-x: clip;
+}
+
+body {
+    width: 100%;
+    min-width: 320px;
+    overflow-x: clip;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.wrap {
+    width: min(calc(100% - 40px), 1200px);
+}
+
+/* =====================================================
+   TELAS GRANDES — MONITORES E COMPUTADORES
+   A partir de 1440px
+===================================================== */
+
+@media (min-width: 1440px) {
+
+    .wrap {
+        max-width: 1300px;
+    }
+
+    header.site .wrap {
+        padding-left: 35px;
+        padding-right: 35px;
+    }
+
+    .hero {
+        max-width: 1100px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    .card h3 {
+        font-size: 1.25rem;
+    }
+
+    .article-layout .article-image {
+        width: 45%;
+    }
+
+    .footer-content {
+        max-width: 1300px;
+    }
+}
+
+/* =====================================================
+   TELAS ULTRAWIDE — MONITORES GRANDES
+   A partir de 1600px
+===================================================== */
+
+@media (min-width: 1600px) {
+
+    .wrap {
+        max-width: 1400px;
+    }
+
+    .hero {
+        max-width: 1150px;
+    }
+
+    .grid {
+        gap: 28px;
+    }
+
+    .hero h1 {
+        font-size: 2.7rem;
+    }
+
+    .article-layout .article-content p {
+        font-size: 1.2rem;
+    }
+}
+
+/* =====================================================
+   NOTEBOOKS E COMPUTADORES MENORES
+   De 1025px até 1439px
+===================================================== */
+
+@media (min-width: 1025px) and (max-width: 1439px) {
+
+    .wrap {
+        width: calc(100% - 48px);
+    }
+
+    header.site .wrap {
+        gap: 10px;
+    }
+
+    .logo-img {
+        width: 110px;
+    }
+
+    nav ul {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px;
+        font-size: .88rem;
+    }
+
+    .hero {
+        width: 90%;
+        min-height: 420px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .footer-main {
+        gap: 30px;
+    }
+
+    .footer-brand h2,
+    .footer-brand p {
+        margin-left: 30px;
+    }
+
+    .footer-bottom p,
+    .footer-bottom span {
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+}
+
+/* =====================================================
+   TABLETS NA HORIZONTAL E TELAS INTERMEDIÁRIAS
+   De 769px até 1024px
+===================================================== */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .wrap {
+        width: calc(100% - 40px);
+    }
+
+    /* Cabeçalho */
+
+    header.site .wrap {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 12px 20px;
+        gap: 12px;
+    }
+
+    .logo-img {
+        width: 90px;
+    }
+
+    nav {
+        flex: 1 1 auto;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 4px;
+    }
+
+    nav a {
+        padding: 7px 9px;
+        font-size: .85rem;
+    }
+
+    .input-container {
+        width: 260px;
+        min-width: 180px;
+        flex: 0 1 260px;
+    }
+
+    /* Conteúdo principal */
+
+    main {
+        padding-top: 22px;
+    }
+
+    .hero {
+        width: 95%;
+        min-height: 380px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero.concepts-teaser {
+        min-height: 420px;
+    }
+
+    /* Cards */
+
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .card h3 {
+        font-size: 1.08rem;
+    }
+
+    .section-title h2 {
+        font-size: 1.4rem;
+    }
+
+    /* Artigos */
+
+    .article-layout .article-image {
+        width: 42%;
+        margin-left: 22px;
+    }
+
+    .article-layout .article-content h1 {
+        font-size: 2rem;
+    }
+
+    .article-layout .article-content p {
+        font-size: 1.05rem;
+    }
+
+    /* Rodapé */
+
+    .footer-main {
+        grid-template-columns: 1.2fr 1fr;
+        gap: 30px;
+    }
+
+    .footer-brand h2,
+    .footer-brand p {
+        margin-left: 0;
+    }
+
+    .footer-bottom p,
+    .footer-bottom span {
+        margin: 0;
+    }
+
+    .accessibility-menu-row {
+        margin-left: 0;
+    }
+}
+
+/* =====================================================
+   CELULARES GRANDES E TABLETS PEQUENOS
+   De 601px até 768px
+===================================================== */
+
+@media (min-width: 601px) and (max-width: 768px) {
+
+    .wrap {
+        width: calc(100% - 32px);
+    }
+
+    /* Cabeçalho */
+
+    header.site .wrap {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 12px 16px;
+        gap: 12px;
+    }
+
+    .logo-img {
+        width: 84px;
+    }
+
+    nav {
+        width: 100%;
+        order: 3;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 6px;
+    }
+
+    nav a {
+        padding: 8px;
+        font-size: .85rem;
+    }
+
+    .input-container {
+        width: 250px;
+        min-width: 180px;
+        flex: 0 1 250px;
+    }
+
+    /* Banner */
+
+    .hero-grid {
+        padding: 5px;
+    }
+
+    .hero {
+        width: 100%;
+        min-height: 350px;
+    }
+
+    .hero .txt {
+        padding: 22px;
+    }
+
+    .hero h1 {
+        font-size: 1.9rem;
+    }
+
+    .hero.concepts-teaser {
+        min-height: 380px;
+    }
+
+    /* Seções */
+
+    .section-title {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .section-title h2 {
+        font-size: 1.35rem;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .card .body {
+        padding: 13px;
+    }
+
+    .card h3 {
+        font-size: 1rem;
+    }
+
+    /* Pesquisa */
+
+    .input-container {
+        max-width: 100%;
+    }
+
+    /* Artigos */
+
+    .article-layout .article-image {
+        width: 45%;
+        margin-left: 18px;
+    }
+
+    .article-layout .article-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .article-layout .article-content p {
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+
+    /* Rodapé */
+
+    .footer-content {
+        width: min(calc(100% - 40px), 1200px);
+        padding: 35px 0 20px;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .footer-brand h2,
+    .footer-brand p {
+        margin-left: 0;
+    }
+
+    .footer-bottom {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .footer-bottom p,
+    .footer-bottom span {
+        margin: 0;
+    }
+
+    .accessibility-menu-row {
+        margin-left: 0;
+    }
+}
+
+/* =====================================================
+   CELULARES — TELAS ATÉ 600px
+===================================================== */
+
+@media (max-width: 600px) {
+
+    /* Estrutura geral */
+
+    .wrap {
+        width: calc(100% - 28px);
+        padding: 12px 0;
+    }
+
+    main {
+        padding: 18px 0 30px;
+    }
+
+    /* Cabeçalho */
+
+    header.site .wrap {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 12px 14px;
+        gap: 12px;
+    }
+
+    .logo-img {
+        width: 76px;
+    }
+
+    nav {
+        width: 100%;
+        order: 3;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+        gap: 5px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        display: inline-block;
+        padding: 7px 9px;
+        font-size: .82rem;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    /* Pesquisa */
+
+    .input-container {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        flex: 1 1 100%;
+        margin-left: 0;
+    }
+
+    .input-field {
+        height: 42px;
+        font-size: 14px;
+    }
+
+    /* Banner principal */
+
+    .hero-grid {
+        padding: 0;
+    }
+
+    .hero {
+        width: 100%;
+        min-height: 330px;
+        border-radius: 12px;
+    }
+
+    .hero .txt {
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: clamp(1.55rem, 6vw, 2rem);
+    }
+
+    .hero.concepts-teaser {
+        min-height: 360px;
+        background-position: center;
+    }
+
+    .hero.concepts-teaser .txt {
+        padding: 20px;
+    }
+
+    .hero.concepts-teaser h1 {
+        font-size: 1.65rem;
+    }
+
+    .hero.concepts-teaser p {
+        font-size: .92rem;
+    }
+
+    /* Títulos das seções */
+
+    .section-title {
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin: 32px 0 15px;
+    }
+
+    .section-title h2 {
+        font-size: 1.3rem;
+    }
+
+    .section-title a {
+        font-size: .75rem;
+        padding: 6px 8px;
+    }
+
+    /* Cards */
+
+    .grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .card img {
+        aspect-ratio: 16 / 9;
+    }
+
+    .card .body {
+        padding: 15px;
+        gap: 9px;
+    }
+
+    .card h3 {
+        font-size: 1.08rem;
+        min-height: auto;
+    }
+
+    .card p {
+        font-size: .92rem;
+    }
+
+    /* Filtros */
+
+    .filters {
+        gap: 7px;
+    }
+
+    .chip {
+        padding: 7px 11px;
+        font-size: .82rem;
+    }
+
+    /* Artigos */
+
+    .article-layout {
+        display: flow-root;
+    }
+
+    .article-layout .article-image {
+        float: none;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 10;
+        margin: 0 0 20px;
+    }
+
+    .article-layout .article-content h1 {
+        font-size: 1.65rem;
+        line-height: 1.25;
+        margin: 12px 0;
+    }
+
+    .article-layout .article-summary {
+        font-size: .98rem;
+        line-height: 1.7;
+    }
+
+    .article-layout .article-content p {
+        font-size: 1rem;
+        line-height: 1.8;
+        margin-bottom: 19px;
+    }
+
+    .article-sources {
+        margin-top: 25px;
+        padding-top: 20px;
+    }
+
+    .article-sources h2 {
+        font-size: 1.2rem;
+    }
+
+    .article-sources ul {
+        padding-left: 18px;
+        overflow-wrap: anywhere;
+    }
+
+    .back {
+        font-size: .85rem;
+    }
+
+    /* Página Sobre */
+
+    .about {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .about h1 {
+        font-size: 1.7rem;
+    }
+
+    .about p {
+        font-size: .95rem;
+        line-height: 1.75;
+    }
+
+    /* Rodapé */
+
+    footer {
+        margin-top: 35px;
+    }
+
+    .footer-content {
+        width: min(calc(100% - 36px), 1200px);
+        padding: 30px 0 18px;
+    }
+
+    .footer-main {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+        padding-bottom: 25px;
+    }
+
+    .footer-brand h2 {
+        font-size: 1.4rem;
+        margin: 0 0 10px;
+    }
+
+    .footer-brand p {
+        margin: 0;
+        font-size: .9rem;
+    }
+
+    .footer-links h3,
+    .footer-accessibility h3 {
+        margin-top: 0;
+    }
+
+    .footer-accessibility p {
+        font-size: .9rem;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 10px;
+        padding-top: 18px;
+    }
+
+    .footer-bottom p,
+    .footer-bottom span {
+        margin: 0;
+        font-size: .78rem;
+    }
+
+    /* Acessibilidade */
+
+    .accessibility-menu-row {
+        width: 100%;
+        justify-content: flex-end;
+        margin: 15px 0;
+        margin-left: 0;
+    }
+
+    .accessibility-panel {
+        width: min(230px, calc(100vw - 35px));
+        right: 0;
+    }
+
+    /* Botões */
+
+    .btn {
+        padding: 10px 14px;
+        font-size: .88rem;
+    }
+}
+
+/* =====================================================
+   CELULARES PEQUENOS — ATÉ 380px
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .wrap {
+        width: calc(100% - 22px);
+    }
+
+    .logo-img {
+        width: 68px;
+    }
+
+    nav ul {
+        gap: 3px;
+    }
+
+    nav a {
+        padding: 6px;
+        font-size: .76rem;
+    }
+
+    .hero {
+        min-height: 300px;
+    }
+
+    .hero .txt {
+        padding: 15px;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero.concepts-teaser {
+        min-height: 330px;
+    }
+
+    .hero.concepts-teaser h1 {
+        font-size: 1.45rem;
+    }
+
+    .section-title h2 {
+        font-size: 1.15rem;
+    }
+
+    .card h3 {
+        font-size: 1rem;
+    }
+
+    .article-layout .article-content h1 {
+        font-size: 1.45rem;
+    }
+
+    .about {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    header.site .wrap {
+        position: relative;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 10px 14px;
+    }
+
+    header.site .logo {
+        order: 0;
+        margin-right: auto;
+    }
+
+    header.site .input-container {
+        order: 1;
+        width: 42px;
+        min-width: 42px;
+        max-width: 42px;
+        height: 42px;
+        flex: 0 0 42px;
+        margin-left: 0;
+        overflow: hidden;
+        transition: width .32s ease, max-width .32s ease, flex-basis .32s ease;
+    }
+
+    header.site .input-container.expanded {
+        width: calc(100vw - 178px);
+        min-width: 42px;
+        max-width: calc(100vw - 178px);
+        flex: 0 1 calc(100vw - 178px);
+        background: #101b3b;
+        border: 1px solid #465780;
+        border-radius: 25px;
+    }
+
+    header.site .input-field {
+        display: block;
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: calc(100% - 42px);
+        height: 42px;
+        padding: 10px 10px 10px 0;
+        border: 0;
+        border-radius: 25px;
+        background: transparent;
+        box-shadow: none;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: opacity .14s ease;
+    }
+
+    header.site .input-container.expanded .input-field {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
+
+    header.site .input-icon {
+        left: 0;
+        width: 42px;
+        height: 42px;
+        padding: 0;
+        border: 1px solid var(--line);
+        background: var(--card);
+        cursor: pointer;
+        pointer-events: auto;
+    }
+
+    header.site .input-container.expanded .input-icon {
+        border-color: transparent;
+        background: transparent;
+        animation: searchIconFocus .38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    header.site .input-container:focus-within .input-icon {
+        left: 0;
+        width: 42px;
+        height: 42px;
+        background: var(--accent);
+        color: #ffffff;
+    }
+
+    header.site .input-container.expanded .input-field:focus {
+        border: 0;
+        box-shadow: none;
+    }
+
+    header.site .menu-toggle {
+        display: inline-flex;
+        order: 2;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        padding: 0;
+        border: 1px solid var(--line);
+        background: var(--card);
+        color: var(--fg);
+    }
+
+    header.site nav {
+        display: none;
+        order: 4;
+        width: 100%;
+        flex: 1 0 100%;
+        margin-top: 4px;
+    }
+
+    header.site nav.open {
+        display: block;
+    }
+
+    header.site nav ul {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    header.site nav a {
+        display: block;
+        padding: 10px 12px;
+    }
+
+    .grid {
+        gap: 12px;
+    }
+
+    .card .body {
+        padding: 12px;
+        gap: 7px;
+    }
+
+    .card h3 {
+        font-size: 1rem;
+    }
+
+    .card p {
+        font-size: .86rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .card {
+        flex-direction: row;
+    }
+
+    .card img {
+        align-self: stretch;
+        width: 32%;
+        aspect-ratio: 1 / 1;
+    }
+
+    .card .body {
+        min-width: 0;
+        padding: 10px 12px;
+        gap: 6px;
+    }
+
+    .card .tag {
+        padding: 3px 6px;
+        font-size: .68rem;
+    }
+
+    .card h3 {
+        font-size: .94rem;
+        line-height: 1.3;
+    }
+
+    .card p {
+        font-size: .82rem;
+        line-height: 1.4;
+        -webkit-line-clamp: 2;
+    }
+
+    .card .meta {
+        font-size: .7rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .card img {
+        width: 30%;
+    }
+
+    .card .body {
+        padding: 8px;
+    }
+
+    .card h3 {
+        font-size: .9rem;
+    }
+
+    .card p {
+        font-size: .78rem;
+    }
+}
+
+/* =====================================================
+   ACESSIBILIDADE — REDUÇÃO DE MOVIMENTO
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
     }
 }
