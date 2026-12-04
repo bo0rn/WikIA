@@ -3,7 +3,7 @@
   "cat": "Outros",
   "t": "Entenda como a IA está revolucionando a detecção precoce do câncer de mama e salvando vidas",
   "r": "A inteligência artificial está desempenhando um papel crucial na detecção precoce do câncer de mama, ajudando médicos a identificar tumores que poderiam passar despercebidos, aumentando significativamente as chances de tratamento bem-sucedido.",
-  "img": "../css/assets/imagens/noticias/N35O - ia-saude.jpeg",
+  "img": "./css/assets/imagens/noticias/N35O - ia-saude.jpeg",
   "d": "01/12/2026",
   "h": "19:57",
   "paragrafos": [

@@ -3,7 +3,7 @@
   "cat": "Outros",
   "t": "Entenda como câmeras com inteligência artificial estão sendo usadas para fiscalizar rodovias e reduzir acidentes",
   "r": "As rodovias ganham um reforço na fiscalização com a implementação de câmeras equipadas com inteligência artificial, capazes de identificar infrações de trânsito e contribuir para a segurança viária.",
-  "img": "../css/assets/imagens/noticias/N34O - rodovia-ia.jpg",
+  "img": "./css/assets/imagens/noticias/N34O - rodovia-ia.jpg",
   "d": "01/12/2026",
   "h": "11:20",
   "paragrafos": [

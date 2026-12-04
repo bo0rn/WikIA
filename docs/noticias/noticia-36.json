@@ -3,7 +3,7 @@
   "cat": "Outros",
   "t": "Como a inteligência artificial está impactando o mercado de trabalho e os empregos no Brasil",
   "r": "A inteligência artificial está transformando o mercado de trabalho no Brasil, com impactos significativos sobre diversos setores e profissões. Embora a automação possa levar à substituição de alguns empregos, também cria novas oportunidades e demandas por habilidades tecnológicas.",
-  "img": "../css/assets/imagens/noticias/N36O - Inteligencia-Artificial-no-mercado-de-trabalho.jpg",
+  "img": "./css/assets/imagens/noticias/N36O - Inteligencia-Artificial-no-mercado-de-trabalho.jpg",
   "d": "01/12/2026",
   "h": "20:21",
   "paragrafos": [

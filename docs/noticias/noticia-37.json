@@ -3,7 +3,7 @@
   "cat": "Outros",
   "t": "impactos dos data centers de inteligência artificial no meio ambiente e na sociedade",  
   "r": "A expansão dos data centers de inteligência artificial tem gerado preocupações significativas tendo em vista seus impactos ambientais e sociais, incluindo o consumo de energia, a emissão de gases de efeito estufa, a pegada de carbono, a biodiversidade local e a soberania de dados.",
-  "img": "../css/assets/imagens/noticias/N37O - data-centers.jpg",
+  "img": "./css/assets/imagens/noticias/N37O - data-centers.jpg",
   "d": "30/11/2026",
   "h": "22:25",
   "paragrafos": [

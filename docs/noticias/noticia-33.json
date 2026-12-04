@@ -3,7 +3,7 @@
   "cat": "Outros",
   "t": "Muse, agente de IA da Meta, chega ao Brasil e promete revolucionar a forma como interagimos com a tecnologia",
   "r": "Saiba como o Muse, o novo agente de IA da Meta, está transformando a experiência digital no Brasil, oferecendo recursos avançados de comunicação e automação.",
-  "img": "../css/assets/imagens/muse-ai-meta.jpg",
+  "img": "./css/assets/imagens/muse-ai-meta.jpg",
   "d": "03/12/2026",
   "h": "09:00",
   "paragrafos": [

@@ -3,7 +3,7 @@
   "cat": "Outros",
   "t": "Milei compartilha vídeo feito com IA em que aparece como super-herói agredindo jornalistas",
   "r": "O presidente argentino Javier Milei compartilhou um vídeo produzido com inteligência artificial em que aparece agredindo jornalistas.",
-  "img": "../css/assets/imagens/noticias/N32O - milei.jpg",
+  "img": "./css/assets/imagens/noticias/N32O - milei.jpg",
   "d": "01/12/2026",
   "h": "12:08",
   "paragrafos": [
