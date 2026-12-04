@@ -1,0 +1,29 @@
+{
+  "id": 9,
+  "cat": "Tecnologia",
+  "t": "EUA x China: disputa por chips de IA e negociações estratégicas",
+  "r": "A disputa entre Estados Unidos e China avança com restrições ao acesso global a chips de IA e negociações estratégicas sobre tecnologia e tarifas.",
+  "img": "../css/assets/imagens/noticias/N9T - euaCHINA.jpeg",
+  "d": "03/12/2026",
+  "h": "01:26",
+  "paragrafos": [
+    "A disputa tecnológica e geopolítica entre Estados Unidos e China ganhou novos capítulos estratégicos no setor de inteligência artificial. Em novembro de 2026, o governo norte-americano anunciou novas restrições ao acesso e à exportação de chips avançados de IA destinados a data centers localizados fora dos Estados Unidos — medida que inclui o Brasil — com o objetivo de impedir que empresas chinesas utilizem infraestruturas instaladas em terceiros países para treinar seus modelos.",
+    "Paralelamente às barreiras de hardware, análises do setor apontam que empresas chinesas têm utilizado modelos de inteligência artificial desenvolvidos nos Estados Unidos como referência e base para treinar sistemas próprios. Essa estratégia permite acelerar o desenvolvimento tecnológico e reduzir significativamente os custos computacionais e financeiros envolvidos no processo.",
+    "No campo diplomático, os dois países haviam concordado, em setembro de 2026, em estabelecer canais de diálogo sobre inteligência artificial e negociar a redução de tarifas comerciais. No entanto, as novas restrições impostas por Washington sobre o fornecimento global de semicondutores voltaram a elevar as tensões entre as duas maiores economias do mundo, evidenciando o peso estratégico da IA na disputa pela liderança global."
+  ],
+  "fontes": [
+      {
+        "titulo": "G1 – EUA vão restringir acesso da China a chips de IA e medida inclui o Brasil",
+        "url": "https://g1.globo.com/tecnologia/noticia/2026/11/16/eua-vao-restringir-acesso-da-china-a-chips-de-ia-medida-inclui-brasil.ghtml"
+      },
+      {
+        "titulo": "Estadão/TecMundo – China usa modelos de IA dos EUA para reduzir custos",
+        "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/china-usa-modelos-de-ia-dos-eua-para-treinar-sistemas-proprios-e-reduzir-custos/"
+      },
+      {
+        "titulo": "Agência Brasil – China e EUA concordam em dialogar sobre IA e reduzir tarifas",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/china-e-eua-concordam-em-dialogar-sobre-ia-e-reduzir-tarifas"
+      }
+    ]
+}
+

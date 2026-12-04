@@ -1,0 +1,24 @@
+{
+  "id": 11,
+  "cat": "Educação",
+  "t": "MEC homologa regras para uso de IA na educação e autoriza uso na correção de questões dissertativas",
+  "r": "Mec começa a discutir sobre a inteligencia artificial na educação, veja;",
+  "img": "../css/assets/imagens/noticias/N11E - MEC.jpg",
+  "d": "02/12/2026",
+  "h": "05:14",
+  "paragrafos":  [
+    "O mec cria uma lista demonstrando formas éticas e funcionais de como usar a IA em cada periodo escolar. ",
+    "Educação infantil: Uso proibido para alunos (mesmo com mediação); docentes podem usar para planejamento, gestão e acessibilidade.",
+    "Ensino fundamental: Acesso autônomo proibido. Anos iniciais (1º ao 5º) vetam IA generativa/conversacional mesmo mediada (salvo acessibilidade); anos finais (6º ao 9º) permitem IA generativa apenas em atividades mediadas por educadores e inserem o tema no currículo.",
+    "Ensino médio: Sem proibição específica ao uso individual pelos alunos; foco em pensamento crítico, proteção de dados e pré-correção auxiliar sem substituir a avaliação humana.",
+    "Ensino superior: Exige políticas institucionais próprias, transparência e declaração de uso em trabalhos e pesquisas, sem reconhecer a IA como autora."
+
+  ],
+  "fontes": [
+      {
+        "titulo": "MEC homologa regras para uso de IA na educação e autoriza uso na correção de questões dissertativas; veja detalhes",
+        "url": "https://g1.globo.com/educacao/noticia/2026/11/10/mec-homologa-regras-para-uso-da-inteligencia-artificial-na-educacao.ghtml"
+      }
+    ]
+}
+

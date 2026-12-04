@@ -1,0 +1,24 @@
+{
+  "id": 18,
+  "cat": "Educação",
+  "t": "Um professor particular de IA para cada aluno: ficção ou já é realidade",
+  "r": "Plataformas educacionais já utilizam inteligência artificial para adaptar atividades, esclarecer dúvidas e acompanhar o desempenho dos estudantes de forma personalizada",
+  "img": "../css/assets/imagens/noticias/N18E - professorIA.webp",
+  "d": "02/12/2026",
+  "h": "20:11",
+  "paragrafos": [
+    "A reportagem da Exame conclui que ter um tutor de IA individualizado já está saindo da ficção e ganhando escala na prática, mas funciona como apoio e personalização contínua — não como substituto do docente.",
+    "Superando a barreira do custo: antes, o acompanhamento individual era caro e difícil de escalar; hoje, sistemas de IA permitem adaptar explicações, sugerir exercícios de reforço e ajustar o ritmo de estudo para milhares de alunos simultaneamente.",
+    "Exemplo no Brasil: o texto destaca a LEIA (Laboratório de Educação em Inteligência Artificial), tutora virtual desenvolvida pelo SESI-SP com tecnologia da Microsoft e treinada com o próprio material didático da instituição para alinhar respostas ao currículo dentro e fora da sala de aula.",
+    "Como funciona um tutor educacional: diferente de um chatbot genérico, ele se baseia nos conteúdos da escola para reduzir respostas fora do contexto, reformula explicações quando o aluno não entende, traz novos exemplos e propõe desafios compatíveis com o nível demonstrado.",
+     "O papel do professor: especialistas apontam que o docente não é substituído, mas ganha alcance. A IA apoia dúvidas frequentes, adaptação de atividades e monitoramento, enquanto o professor conduz a aula, estimula o pensamento crítico, trabalha competências socioemocionais e faz avaliações mais amplas. "
+
+  ],
+  "fontes": [
+      {
+        "titulo": "Um professor particular de IA para cada aluno: ficção ou já é realidade",
+        "url": "https://exame.com/inteligencia-artificial/um-professor-particular-de-ia-para-cada-aluno-ficcao-ou-ja-e-realidade/?utm_source=copiaecola&utm_medium=compartilhamento"
+      }
+    ]
+}
+

@@ -1,0 +1,27 @@
+{
+  "id": 38,
+  "cat": "Outros",
+  "t": "Situação do Mercosul gera polêmica após divulgação de foto alterada com IA, colocando bigode no chanceler brasileiro",
+  "r": "A Organização do Mercosul enfrenta críticas após divulgar uma foto da reunião de cúpula que mostrava o chanceler brasileiro, Mauro Vieira, com um bigode que não estava presente na realidade. A imagem gerou controvérsia, com suspeitas de que tenha sido alterada com o uso de inteligência artificial (IA). A situação levanta questionamentos sobre a autenticidade das imagens oficiais e a ética na manipulação de conteúdo visual em contextos diplomáticos.",
+  "img": "../css/assets/imagens/noticias/N38O - mercosul.jpg",
+  "d": "01/12/2026",
+  "h": "22:25",
+  "paragrafos": [
+    "Na manhã de hoje, a Organização do Mercosul divulgou uma foto oficial da reunião de cúpula entre os líderes dos países membros. No entanto, a imagem gerou polêmica ao mostrar o chanceler brasileiro, Mauro Vieira, com um bigode que não estava presente na realidade. A suspeita é de que a foto tenha sido alterada com o uso de inteligência artificial (IA), levantando questionamentos sobre a autenticidade da imagem e a ética na manipulação de fotos oficiais."
+  ],
+  "fontes": [
+      {
+        "titulo": "Mercosul divulga foto alterada com IA e chanceler do Brasil ganha bigode",
+        "url": "https://www.cnnbrasil.com.br/blogs/luciana-taddeo/internacional/mercosul-divulga-foto-alterada-com-ia-e-chanceler-do-brasil-ganha-bigode/"
+      },
+      {
+        "titulo": "Mercosul se desculpa por foto de IA que colocou bigode em Mauro Vieira",
+        "url": "https://www.metropoles.com/mundo/mercosul-se-desculpa-por-foto-de-ia-que-colocou-bigode-em-mauro-vieira"
+      },
+      {
+        "titulo": "Organização do Mercosul divulga foto de Mauro Vieira com bigode; imagem teria sido editada com IA",
+        "url": "https://g1.globo.com/politica/noticia/2026/12/03/organizacao-do-mercosul-divulga-foto-de-mauro-vieira-com-bigode-imagem-teria-sido-editada-com-ia.ghtml"
+      }
+    ]
+}
+

@@ -1,0 +1,26 @@
+{
+  "id": 31,
+  "cat": "Outros",
+  "t": "IA reproduz gol de Pelé que nunca foi filmado e ganha medalha de ouro",
+  "r": "Em 1959, Pelé marcou um gol histórico que nunca foi filmado. Em 2026, o Google utilizou inteligência artificial, relatos e registros históricos para reconstruir a jogada em vídeo. Além disso, o lance recebeu uma medalha de ouro, exposta no Museu Pelé, em Santos.",
+  "img": "../css/assets/imagens/noticias/N31O - gol-pele.jpg",
+  "d": "20/11/2026",
+  "h": "15h40",
+  "paragrafos": [
+    "O gol mais bonito de Pelé, marcado em 1961, que nunca foi filmado, foi recriado por uma inteligência artificial do Google e ganhou uma medalha de ouro, que agora está exposta no museu do Rei do Futebol. A IA utilizou fotos e vídeos da época para reconstruir o lance histórico, permitindo que os fãs revivessem o momento em detalhes. A iniciativa destaca o potencial da tecnologia para preservar e celebrar momentos icônicos do esporte, mesmo quando registros visuais originais não estão disponíveis."
+  ],
+  "fontes": [
+      {
+        "titulo": "Gol de Pelé que nunca foi filmado ganha medalha de ouro exposta no museu do Rei do Futebol",
+        "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/11/20/gol-de-pele-que-nunca-foi-filmado-ganha-medalha-de-ouro-exposta-no-museu-do-rei-do-futebol.ghtml"
+      },
+      {
+        "titulo": "Gol mais bonito de Pelé é reconstruído por IA do Google",
+        "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/gol-mais-bonito-de-pele-e-reconstruido-por-ia-do-google/"
+      },
+      {
+        "titulo": "Entenda o passo a passo de como a IA do Google recriou o gol mais bonito de Pelé; veja o lance",
+        "url": "https://www.estadao.com.br/esportes/entenda-o-passo-a-passo-de-como-a-ia-do-google-recriou-o-gol-mais-bonito-de-pele-veja-o-lance/"
+      }
+    ]
+}
