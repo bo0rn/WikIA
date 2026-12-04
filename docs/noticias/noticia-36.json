@@ -1,0 +1,31 @@
+{
+  "id": 36,
+  "cat": "Outros",
+  "t": "Como a inteligência artificial está impactando o mercado de trabalho e os empregos no Brasil",
+  "r": "A inteligência artificial está transformando o mercado de trabalho no Brasil, com impactos significativos sobre diversos setores e profissões. Embora a automação possa levar à substituição de alguns empregos, também cria novas oportunidades e demandas por habilidades tecnológicas.",
+  "img": "../css/assets/imagens/noticias/N36O - Inteligencia-Artificial-no-mercado-de-trabalho.jpg",
+  "d": "01/12/2026",
+  "h": "20:21",
+  "paragrafos": [
+    "A inteligência artificial está transformando o mercado de trabalho no Brasil, com impactos significativos sobre diversos setores e profissões. Embora a automação possa levar à substituição de alguns empregos, também cria novas oportunidades e demandas por habilidades tecnológicas."
+  ],
+  "fontes": [
+      {
+        "titulo": "Avanço da IA preocupa 52% dos brasileiros e 42% temem impacto em empregos",
+        "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/avanco-da-ia-preocupa-52-dos-brasileiros-e-42-temem-impacto-em-empregos/"
+      },
+      {
+        "titulo": "Seu emprego ainda vai existir daqui a cinco anos? Pesquisadora responde",
+        "url": "https://www.estadao.com.br/economia/o-impacto-da-ia-nao-e-demissao-e-o-desaparecimento-dos-cargos-de-entrada-afirma-pesquisadora/"
+      },
+      {
+        "titulo": "IA transforma o mercado de trabalho e já impacta profissões mais expostas à automação",
+        "url": "https://csb.org.br/noticias/ia-transforma-mercado-trabalho"
+      },
+      {
+        "titulo": "Inteligência Artificial já reduz emprego entre jovens no Brasil e ameaça formação profissional",
+        "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/04/23/inteligencia-artificial-ja-reduz-emprego-entre-jovens-no-brasil-e-ameaca-formacao-profissional.ghtml"
+      }
+    ]
+}
+

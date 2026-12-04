@@ -1,0 +1,19 @@
+{
+  "id": 24,
+  "cat": "Regulamentação",
+  "t": "O Brasil avança com plano para fortalecer órgão de fiscalização e enfrentar as grandes empresas de tecnologia.",
+  "r": " O governo brasileiro e parlamentares aliados querem ampliar os poderes do Cade, órgão de defesa da concorrência, para que ele possa coibir melhor as práticas abusivas das grandes empresas de tecnologia, preparando o terreno para mais um confronto com os Estados Unidos.",
+  "img": "../css/assets/imagens/noticias/N24R - Cade.avif",
+  "d": "01/12/26",
+  "h": "7h04",
+  "paragrafos": [
+    "O projeto de lei deverá ser votado pela primeira vez na Câmara dos Deputados do Brasil nesta quarta-feira. Se aprovado, abrirá caminho para mais um confronto entre os governos do presidente Luiz Inácio Lula da Silva e do presidente americano Donald Trump , que frequentemente divergem em questões que vão da política ao comércio. Na semana passada, o governo dos EUA propôs novas tarifas sobre as indústrias de açúcar e aviação do Brasil, alegando práticas comerciais abusivas por parte do país. O projeto de lei visa criar um ambiente mais competitivo e abrir espaço para que as empresas brasileiras prosperem nos mercados digitais, em vez de serem sufocadas por empresas maiores, disse o deputado Aliel Machado, do Partido Verde, à Reuters."
+  ],
+  "fontes": [
+      {
+        "titulo": "O Brasil avança com plano para enfrentar as grandes empresas de tecnologia",
+        "url": "https://www.reuters.com/sustainability/boards-policy-regulation/brazil-moves-ahead-with-plan-empower-watchdog-take-big-tech-2026-12-01/"
+      }
+    ]
+}
+

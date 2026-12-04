@@ -1,0 +1,24 @@
+{
+  "id": 19,
+  "cat": "Educação",
+  "t": "Entenda como um comando oculto “entregou” alunos que usaram IA",
+  "r": "Mais do que flagrar a cola, o caso levanta dúvidas sobre como escolas devem avaliar alunos em tempos de inteligência artificial",
+  "img": "../css/assets/imagens/noticias/N19E - prova.webp",
+  "d": "02/12/2026",
+  "h": "20:16",
+  "paragrafos": [
+    "O professor de História Jason Gibson, da Universidade Estadual de Alcorn (EUA), identificou 32 de 35 alunos de duas turmas usando chatbots de IA em uma atividade online ao esconder uma instrução no enunciado que obrigava a ferramenta a incluir a palavra Madagascar sem contexto em trechos aleatórios da resposta.",
+    "Como o comando oculto funcionou: Gibson escreveu a instrução em fonte branca sobre fundo branco em uma questão sobre a Revolução Industrial. A mensagem era invisível para quem apenas lia na tela, mas ia junto quando o aluno copiava e colava o texto em um chatbot — que cumpriu a ordem e gerou frases sem sentido (como referências a Madagascar flutuando ou uma bicicleta roxa), entregando quem enviou o texto sem revisar.",
+    "Lógica técnica (prompt injection): o recurso se assemelha a um prompt injection indireto, quando uma instrução embutida em um conteúdo externo manipula o comportamento ou a saída da IA. Como a máquina não identifica a armadilha ou a ironia do contexto, executa o comando literalmente.",
+    "Limites dos detectores de IA: a matéria ressalta que detectores automáticos não são confiáveis, apresentam falhas (como falsos positivos, inclusive em não nativos no idioma do teste) e levaram a própria OpenAI a tirar do ar uma ferramenta do tipo — reforçando a necessidade de diretrizes institucionais claras.",
+    "Repensar a avaliação na educação: o neurocientista e especialista em IA Álvaro Machado Dias destaca que o mais crítico foi a entrega sem leitura ou revisão delegar o próprio processo de aprendizagem, citando também estudos do MIT sobre menor retenção e autoria percebida ao escrever com chatbots. Ele defende adaptar as avaliações para exigir interpretação, senso crítico e análise de erros em respostas de IA, além de coerência entre regras para alunos e professores."
+    
+  ],
+  "fontes": [
+      {
+        "titulo": "Entenda como um comando oculto “entregou” alunos que usaram IA",
+        "url":  "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/entenda-como-um-comando-oculto-entregou-alunos-que-usaram-ia/"
+      }
+    ]
+}
+

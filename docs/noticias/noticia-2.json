@@ -1,0 +1,40 @@
+{
+  "id": 2,
+  "cat": "Tecnologia",
+  "t": "Empresas usam IA generativa na gestão e no atendimento",
+  "r": "Empresas brasileiras e internacionais incorporam IA generativa em atendimento, gestão, análise de dados e operações internas.",
+  "img": "../css/assets/imagens/noticias/N2T - empresasUsando.jpeg",
+  "d": "02/12/2026",
+  "h": "02:47",
+  "paragrafos": [
+    "O avanço da <strong>inteligência artificial generativa</strong> deixou de ser apenas uma aposta experimental e passou a integrar de forma ampla a rotina e os produtos das empresas do setor de tecnologia. De acordo com projeções citadas pela Exame, o mercado global de inteligência artificial tem previsão de crescimento de 190 bilhões de dólares, impulsionado justamente pela adoção acelerada dessas ferramentas nas operações corporativas e no desenvolvimento de soluções digitais.",
+    "Na prática, empresas de tecnologia e plataformas digitais vêm incorporando modelos generativos tanto para <strong>otimizar processos internos</strong> quanto para criar recursos voltados ao mercado. Entre as frentes mais comuns estão a automação do atendimento e do relacionamento com clientes, a análise de grandes volumes de dados, a otimização de estratégias digitais e a produção de conteúdos e peças audiovisuais.",
+    "Um exemplo desse movimento no setor de tecnologia para o varejo é o da Linx, que desenvolveu uma solução própria voltada ao comércio conversacional. A ferramenta combina uma rede neural proprietária com o ChatGPT para atender demandas específicas de lojistas de diferentes segmentos, buscando ampliar o engajamento dos consumidores e elevar as taxas de conversão em vendas.",
+    "Outro caso ligado ao ecossistema de tecnologia financeira é o da QINV, que atua em parceria com a plataforma Coinext na oferta de carteiras inteligentes baseadas em inteligência artificial. Segundo a Exame, a implementação de sistemas automatizados para análise operacional permitiu reduzir drasticamente o tempo de processamento, tornando possível avaliar mais de mil casos em menos de 30 minutos.",
+    "Além das aplicações voltadas diretamente ao usuário final, ferramentas generativas e assistentes automatizados vêm sendo adotados em escala nas rotinas internas de equipes técnicas, de comunicação e de negócios. Entre os usos recorrentes estão os bots de reunião para transcrição instantânea de áudios em videoconferências, sistemas de apoio à redação e otimização de buscas, além de plataformas que cruzam dados históricos para acelerar a tomada de decisão estratégica."
+  ],
+  "subt": {
+    "t": "Itaú IAI: inteligência artificial no superapp",
+    "paragrafos": [
+      "No Brasil, o Itaú apresentou o <strong>Itaú IAI</strong>, uma iniciativa de inteligência artificial generativa integrada ao contexto do superapp do banco. A proposta representa uma aplicação nacional da tecnologia em um setor no qual as pessoas lidam diariamente com informações, serviços e decisões financeiras.",
+      "A ideia é aproximar o atendimento de uma conversa em linguagem natural: em vez de depender apenas de menus e caminhos predefinidos, o cliente pode interagir com a ferramenta para buscar orientações e encontrar recursos dentro da plataforma. Assim, a IA generativa funciona como uma camada de acesso às informações e aos serviços, enquanto o aplicativo continua sendo o ambiente onde a experiência acontece.",
+      "Esse tipo de assistente pode tornar a navegação mais direta, especialmente quando o usuário não sabe exatamente em qual área do aplicativo está uma informação ou funcionalidade. A tecnologia interpreta o pedido e produz uma resposta contextual, mas suas sugestões não substituem a avaliação do próprio cliente nem o atendimento especializado em situações que exigem análise individual.",
+      "O caso também ilustra como a IA generativa pode ser incorporada à gestão da experiência digital: empresas podem usar interfaces conversacionais para organizar o acesso a serviços, responder dúvidas frequentes e reduzir etapas de navegação. O resultado depende da qualidade das informações disponíveis, dos limites definidos para o sistema e de como a instituição protege os dados usados durante a interação.",
+      "Com o Itaú IAI, o banco se soma ao movimento de empresas nacionais que experimentam formas de combinar inteligência artificial e serviços digitais. A iniciativa mostra uma possibilidade de uso da tecnologia no relacionamento com clientes, mas não significa que a IA tome decisões financeiras pelo usuário ou que toda resposta automatizada dispense conferência."
+    ]
+  },
+  "fontes": [
+    {
+      "titulo": "Exame (Bússola) – 12 empresas que utilizam inteligência artificial em suas operações",
+      "url": "https://exame.com/bussola/12-empresas-que-utilizam-inteligencia-artificial-em-suas-operacoes/"
+    },
+    {
+      "titulo": "OneBrain – Era da IA: onde estamos, últimos lançamentos e empresas que lideram",
+      "url": "https://onebrain.com.br/insights/era-da-ia-onde-estamos-ultimos-lancamentos-e-empresas-que-lideram"
+    },
+    {
+      "titulo": "Itaú – Itaú IAI: inteligência artificial no superapp",
+      "url": "https://feito.itau.com.br/itau-iai-superapp-inteligencia-artificial/"
+    }
+  ]
+}

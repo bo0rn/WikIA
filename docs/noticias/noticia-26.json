@@ -1,0 +1,19 @@
+{
+  "id": 26,
+  "cat": "Regulamentação",
+  "t": "CGU cobra regras obrigatórias e transparência para uso de inteligência artificial no governo federal",
+  "r": "Auditoria detectou regulamentação frágil e fragmentada entre órgãos públicos; Secretaria de Governo Digital diz que já prepara política unificada",
+  "img": "../css/assets/imagens/noticias/N26R - GCU.webp",
+  "d": "25/11/26",
+  "h": "11:50",
+  "paragrafos": [
+    "Após a realização de uma auditoria, a CGU divulgou um relatório com recomendações ao governo para fortalecer a governança de inteligência artificial no âmbito da Administração Pública Federal. O documento  revela que a regulamentação atual do setor ainda é frágil e fragmentada, baseada em orientações sem força obrigatória, o que resulta em um cenário em que os órgãos públicos criam normas isoladas. "
+  ],
+  "fontes": [
+      {
+        "titulo": "CGU cobra regras obrigatórias para uso de inteligência artificial",
+        "url": "https://veja.abril.com.br/brasil/cgu-cobra-regras-obrigatorias-e-transparencia-para-uso-de-inteligencia-artificial-no-governo-federal/"
+      }
+    ]
+}
+
