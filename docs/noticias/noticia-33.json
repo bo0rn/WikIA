@@ -1,18 +1,31 @@
 {
   "id": 33,
   "cat": "Outros",
-  "t": "Empresários brasileiros utilizam inteligência artificial para impulsionar vendas e aumentar o faturamento",
-  "r": "",
-  "img": "../css/assets/imagens/noticias/N33O - Cerebro.webp",
-  "d": "01/12/2026",
-  "h": "12h16",
+  "t": "Muse, agente de IA da Meta, chega ao Brasil e promete revolucionar a forma como interagimos com a tecnologia",
+  "r": "Saiba como o Muse, o novo agente de IA da Meta, está transformando a experiência digital no Brasil, oferecendo recursos avançados de comunicação e automação.",
+  "img": "../css/assets/imagens/muse-ai-meta.jpg",
+  "d": "03/12/2026",
+  "h": "09:00",
   "paragrafos": [
-    "Os empresários Sávio Souza, Giuliana Souza e Victor Romero fundaram a Ellevon AI, empresa que utiliza inteligência artificial para otimizar o processo comercial de outros negócios. A tecnologia atua em diferentes etapas, desde a atração de clientes até o atendimento, a identificação de necessidades e a conclusão das vendas. A proposta é integrar marketing e vendas, evitando a perda de oportunidades causada pela demora no atendimento e pela falta de organização. Antes de implementar as ferramentas, a empresa realiza um diagnóstico das necessidades de cada negócio e desenvolve estratégias personalizadas. Dessa forma, a inteligência artificial busca aumentar o faturamento, reduzir custos e tornar as operações comerciais mais eficientes."
+    "O mais novo modelo de inteligência artificial da Meta, o Muse, acaba de chegar ao Brasil, prometendo transformar a forma como interagimos com a tecnologia. Com recursos avançados de comunicação e automação, o Muse se posiciona como um assistente pessoal capaz de realizar tarefas complexas, desde enviar e-mails até reservar viagens.",
+    "O Muse é projetado para entender e responder a comandos de linguagem natural, tornando a interação com dispositivos digitais mais intuitiva e eficiente. A Meta afirma que o Muse pode aprender com as preferências do usuário, oferecendo sugestões personalizadas e antecipando necessidades antes mesmo de serem expressas.",
+    "Além disso, o Muse é capaz de integrar-se com uma variedade de aplicativos e serviços, permitindo que os usuários gerenciem suas agendas, controlem dispositivos domésticos inteligentes e até mesmo realizem compras online com facilidade. A chegada do Muse ao Brasil marca um passo significativo na expansão da Meta no mercado de inteligência artificial, competindo diretamente com outras empresas líderes no setor, como Google e OpenAI.",
+    "A Meta também anunciou que o Muse estará disponível em uma versão gratuita, permitindo que um amplo público experimente suas funcionalidades sem custo. No entanto, a empresa planeja oferecer recursos premium para usuários que desejam uma experiência mais avançada e personalizada.",
+    "Com a chegada do Muse, a Meta espera não apenas melhorar a experiência digital dos usuários, mas também estabelecer um novo padrão para assistentes de inteligência artificial, promovendo uma interação mais natural e eficiente com a tecnologia."
   ],
   "fontes": [
       {
-        "titulo": "Empresas que mais investem em IA pagam 7 ferramentas por mês",
-        "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/01/empresas-que-mais-investem-em-ia-pagam-7-ferramentas-por-mes-1.ghtml"
+        "titulo": "Muse: agente de IA da Meta chega ao país e acirra briga com Google e OpenAI",
+        "url": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/03/meta-muse-brasil.ghtm"
+      },
+       {
+        "titulo": "Muse, IA da Meta que pode enviar e-mails e reservar viagens por você, chega ao Brasil com versão grátis",
+        "url": "https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pode-enviar-e-mails-e-reservar-viagens-por-voce-chega-ao-brasil.ghtml"
+      },
+      {
+        "titulo": "Meta lança agente de IA pessoal Muse no Brasil com uso grátis",
+        "url": "https://www.estadao.com.br/tecmundo/produto-e-review/meta-lancamento-agente-ia-muse-brasil/"
       }
+      
     ]
 }

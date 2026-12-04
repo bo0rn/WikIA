@@ -1,18 +1,32 @@
 {
   "id": 35,
   "cat": "Outros",
-  "t": "BCE alerta para aumento de ataques cibernéticos a bancos com avanço da IA",
-  "r": "",
-  "img": "../css/assets/imagens/noticias/N35O - bce-ia.webp",
+  "t": "Entenda como a IA está revolucionando a detecção precoce do câncer de mama e salvando vidas",
+  "r": "A inteligência artificial está desempenhando um papel crucial na detecção precoce do câncer de mama, ajudando médicos a identificar tumores que poderiam passar despercebidos, aumentando significativamente as chances de tratamento bem-sucedido.",
+  "img": "../css/assets/imagens/noticias/N35O - ia-saude.jpeg",
   "d": "01/12/2026",
   "h": "19:57",
   "paragrafos": [
-    "O Banco Central Europeu (BCE) alertou que os ataques cibernéticos contra bancos da zona do euro aumentaram significativamente ao longo do último ano, impulsionados pelos avanços da inteligência artificial. Segundo Claudia Buch, supervisora-chefe da instituição, a velocidade e a intensidade dessas ameaças cresceram, tornando os ataques mais frequentes e sofisticados. Durante uma reunião com parlamentares europeus, ela destacou a necessidade de reforçar a segurança digital das instituições financeiras. O alerta reforça a preocupação com o uso da IA por criminosos para aprimorar ataques e explorar vulnerabilidades nos sistemas bancários."
+    "A saúde tem se beneficiado enormemente dos avanços da inteligência artificial, especialmente na detecção precoce do câncer de mama. Estudos recentes indicam que a IA pode ajudar a reduzir em até 80% os diagnósticos tardios, identificando tumores que poderiam passar despercebidos por médicos durante exames de rotina.",
+    "Na China, por exemplo, a implementação de sistemas de IA em hospitais tem permitido que médicos detectem tumores mortais que, de outra forma, poderiam não ser identificados. A tecnologia analisa imagens médicas com precisão e rapidez, auxiliando os profissionais de saúde na tomada de decisões mais informadas e eficazes.",
+    "Além disso, a IA tem se mostrado uma ferramenta valiosa para médicos em todo o mundo, ajudando a aumentar a taxa de detecção de câncer de mama e, consequentemente, salvando vidas. Com a capacidade de analisar grandes volumes de dados e identificar padrões sutis, a inteligência artificial está se tornando uma aliada indispensável na luta contra o câncer, oferecendo esperança para pacientes e profissionais de saúde."
   ],
   "fontes": [
       {
-        "titulo": "BCE diz que ataques cibernéticos a bancos aumentaram com avanço da IA",
-        "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/bce-diz-que-ataques-ciberneticos-a-bancos-aumentaram-com-avanco-da-ia/"
+        "titulo": "IA ajuda a reduzir em 80% diagnósticos tardios de câncer de mama",
+        "url": "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/11/30/ia-ajuda-a-reduzir-em-80-diagnosticos-tardios-de-cancer-de-mama.ghtm"
+      },
+      {
+        "titulo": "A ferramenta de IA capaz de detectar tumores que passaram despercebidos por médicos",
+        "url": "https://www.bbc.com/portuguese/articles/c29wz5d2weyo"
+      },
+      {
+        "titulo": "Na China, IA identifica tumores mortais que médicos não conseguem detectar",
+        "url": "https://www.terra.com.br/vida-e-estilo/saude/na-china-ia-identifica-tumores-mortais-que-medicos-nao-conseguem-detectar,5a44c2051613dc84cd1781a11ec5424d8ut5wn96.html"
+      },
+      {
+        "titulo": "IA ajuda médicos a detectar mais casos de câncer de mama",
+        "url": "https://www.ipea.gov.br/cts/pt/central-de-conteudo/noticias/noticias/464-ia-ajuda-medicos-a-detectar-mais-casos-de-cancer-de-mama"
       }
     ]
 }

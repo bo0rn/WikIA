@@ -1,18 +1,30 @@
 {
   "id": 36,
   "cat": "Outros",
-  "t": "Inteligência artificial transforma hábitos de consumo e desafia estratégias das marcas",
-  "r": "",
-  "img": "../css/assets/imagens/noticias/N36O - marca-ia.webp",
+  "t": "Como a inteligência artificial está impactando o mercado de trabalho e os empregos no Brasil",
+  "r": "A inteligência artificial está transformando o mercado de trabalho no Brasil, com impactos significativos sobre diversos setores e profissões. Embora a automação possa levar à substituição de alguns empregos, também cria novas oportunidades e demandas por habilidades tecnológicas.",
+  "img": "../css/assets/imagens/noticias/N36O - Inteligencia-Artificial-no-mercado-de-trabalho.jpg",
   "d": "01/12/2026",
   "h": "20:21",
   "paragrafos": [
-    "A inteligência artificial vem se tornando uma importante conselheira de compras, influenciando as escolhas dos consumidores e a maneira como as marcas se relacionam com o público. Segundo a pesquisa “IA na Vida Real”, realizada pela consultoria Talk, com apoio do inovabra, 84% dos entrevistados já utilizaram ferramentas de IA para pesquisar produtos. Esse cenário também permite que consumidores criem conteúdos publicitários com a tecnologia, tornando a comunicação das marcas menos previsível. No ambiente profissional, outro desafio é o uso de ferramentas pessoais de IA pelos funcionários sem conhecimento das empresas, prática conhecida como Shadow AI. O estudo também aponta preocupações relacionadas à privacidade, à desinformação, à autoria de conteúdos e à dependência tecnológica, reforçando a necessidade de maior regulamentação e segurança no uso da inteligência artificial."
+    "A inteligência artificial está transformando o mercado de trabalho no Brasil, com impactos significativos sobre diversos setores e profissões. Embora a automação possa levar à substituição de alguns empregos, também cria novas oportunidades e demandas por habilidades tecnológicas."
   ],
   "fontes": [
       {
-        "titulo": "IA vira conselheira de compras: marcas passam a disputar narrativa com fãs",
-        "url": "https://www.cnnbrasil.com.br/valor-de-marca/ia-vira-conselheira-de-compras-marcas-passam-a-disputar-narrativa-com-fas/"
+        "titulo": "Avanço da IA preocupa 52% dos brasileiros e 42% temem impacto em empregos",
+        "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/avanco-da-ia-preocupa-52-dos-brasileiros-e-42-temem-impacto-em-empregos/"
+      },
+      {
+        "titulo": "Seu emprego ainda vai existir daqui a cinco anos? Pesquisadora responde",
+        "url": "https://www.estadao.com.br/economia/o-impacto-da-ia-nao-e-demissao-e-o-desaparecimento-dos-cargos-de-entrada-afirma-pesquisadora/"
+      },
+      {
+        "titulo": "IA transforma o mercado de trabalho e já impacta profissões mais expostas à automação",
+        "url": "https://csb.org.br/noticias/ia-transforma-mercado-trabalho"
+      },
+      {
+        "titulo": "Inteligência Artificial já reduz emprego entre jovens no Brasil e ameaça formação profissional",
+        "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/04/23/inteligencia-artificial-ja-reduz-emprego-entre-jovens-no-brasil-e-ameaca-formacao-profissional.ghtml"
       }
     ]
 }

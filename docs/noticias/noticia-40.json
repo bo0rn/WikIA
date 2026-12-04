@@ -1,18 +1,19 @@
 {
   "id": 40,
   "cat": "Outros",
-  "t": "Pesquisa aponta interesse de pacientes com diabetes no uso de IA para monitorar a glicose",
-  "r": "",
-  "img": "../css/assets/imagens/noticias/N40O - diabetes-ia.webp",
+  "t": "O Método Buffett: 5 Lições para Quem Decide na Era da IA",
+  "r": "o Método Buffett oferece cinco lições valiosas para aqueles que tomam decisões na era da inteligência artificial. As lições destacam a importância de compreender os fundamentos do negócio, manter uma perspectiva de longo prazo, evitar a influência de tendências passageiras, valorizar a simplicidade e a clareza na análise de dados, e reconhecer o papel da tecnologia como uma ferramenta para aprimorar a tomada de decisões estratégicas.",
+  "img": "../css/assets/imagens/noticias/N40O - carreira-warren-buffett.jpg",
   "d": "28/11/2026",
   "h": "14:16",
   "paragrafos": [
-    "Uma pesquisa realizada pela consultoria Global Wellness Institute (GWI), a pedido da Roche Diagnóstica, revelou que 79% dos brasileiros com diabetes utilizariam ferramentas de inteligência artificial capazes de prever alterações nos níveis de glicose antes que aconteçam. O levantamento, realizado com 260 pacientes no Brasil, também apontou que 70% dos entrevistados sentem que a doença afeta significativamente sua saúde mental, enquanto 57% relatam prejuízos na qualidade do sono. Entre os recursos mais desejados está a previsão de oscilações da glicose, que poderia ajudar a reduzir imprevistos e proporcionar maior controle da rotina. Entretanto, a pesquisa avalia as expectativas dos pacientes, não comprovando que essas ferramentas já sejam capazes de prevenir complicações ou melhorar o tratamento."
+    "Na materia publicada pela Forbes, o Método Buffett é apresentado como um guia para aqueles que enfrentam decisões complexas na era da inteligência artificial. As cinco lições destacadas incluem a importância de compreender os fundamentos do negócio, manter uma perspectiva de longo prazo, evitar a influência de tendências passageiras, valorizar a simplicidade e a clareza na análise de dados, e reconhecer o papel da tecnologia como uma ferramenta para aprimorar a tomada de decisões estratégicas.",
+    "O artigo enfatiza que, embora a inteligência artificial ofereça insights valiosos, é crucial que os tomadores de decisão não se deixem levar apenas pelos dados, mas também considerem o contexto e a experiência humana. A combinação de análise de dados avançada com julgamento humano informado é apresentada como a chave para decisões mais eficazes e sustentáveis no ambiente de negócios atual."
   ],
   "fontes": [
       {
-        "titulo": "79% dos brasileiros com diabetes usariam IA para controlar a doença",
-        "url": "https://www.metropoles.com/saude/79-dos-brasileiros-com-diabetes-usariam-ia-para-controlar-a-doenca"
+        "titulo": "O Método Buffett: 5 Lições para Quem Decide na Era da IA",
+        "url": "https://forbes.com.br/colunas/2026/12/o-metodo-buffett-5-licoes-para-quem-decide-na-era-da-ia/"
       }
     ]
 }

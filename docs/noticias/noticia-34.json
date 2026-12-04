@@ -1,18 +1,32 @@
 {
   "id": 34,
   "cat": "Outros",
-  "t": "Câmeras com inteligência artificial vão reforçar fiscalização nas rodovias do RS",
-  "r": "",
+  "t": "Entenda como câmeras com inteligência artificial estão sendo usadas para fiscalizar rodovias e reduzir acidentes",
+  "r": "As rodovias ganham um reforço na fiscalização com a implementação de câmeras equipadas com inteligência artificial, capazes de identificar infrações de trânsito e contribuir para a segurança viária.",
   "img": "../css/assets/imagens/noticias/N34O - rodovia-ia.jpg",
   "d": "01/12/2026",
   "h": "11:20",
   "paragrafos": [
-    "A Polícia Rodoviária Federal (PRF) iniciou testes com câmeras equipadas com inteligência artificial na BR-116, no Rio Grande do Sul. Instalados nos municípios de São Leopoldo e Estância Velha, os equipamentos são capazes de identificar possíveis infrações de trânsito, como uso de celular ao volante, falta do cinto de segurança, ultrapassagens proibidas e circulação pelo acostamento. A tecnologia também permite analisar comportamentos dentro dos veículos e poderá identificar até 82 tipos de irregularidades. As imagens são encaminhadas aos policiais, que precisam confirmar as infrações antes de qualquer aplicação de multa. O projeto-piloto terá duração de 180 dias e busca ampliar a fiscalização e contribuir para a redução de acidentes nas rodovias."
+    "O Departamento Autônomo de Estradas de Rodagem (DAER) do Rio Grande do Sul anunciou a implementação de câmeras com inteligência artificial para reforçar a fiscalização nas rodovias estaduais. Essas câmeras serão capazes de identificar infrações de trânsito, como excesso de velocidade, uso de celular ao volante e falta de cinto de segurança, contribuindo para a redução de acidentes e promovendo maior segurança viária.",
+    "As câmeras com IA utilizam algoritmos avançados para analisar o comportamento dos veículos em tempo real, permitindo uma resposta rápida às infrações detectadas. Além disso, a tecnologia possibilita a emissão automática de notificações e multas, agilizando o processo de fiscalização e garantindo maior eficiência na aplicação das leis de trânsito.",
+    "O DAER destacou que a implementação dessas câmeras faz parte de um esforço contínuo para modernizar a infraestrutura de transporte e melhorar a segurança nas rodovias do estado. A expectativa é que, com o uso da inteligência artificial, seja possível reduzir significativamente o número de acidentes e promover um trânsito mais seguro para todos os usuários das estradas."
   ],
   "fontes": [
       {
-        "titulo": "Câmeras com inteligência artificial nas rodovias",
-        "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-bom-dia-rio-grande/video/cameras-com-inteligencia-artificial-nas-rodovias-15296671.ghtml"
+        "titulo": "Câmeras com IA: como funcionam as tecnologias que detectam infrações nas rodovias?",
+        "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/414856-cameras-com-ia-como-funcionam-as-tecnologia-que-detectam-infracoes-nas-rodovias/"
+      },
+      {
+        "titulo": "Celular e falta de cinto: câmeras com inteligência artificial fiscalizam rodovia no interior de SP",
+        "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/09/30/celular-e-falta-de-cinto-cameras-com-inteligencia-artificial-fiscalizam-rodovia-no-interior-de-sp.ghtml"
+      },
+      {
+        "titulo": "Câmeras com IA reduzem em 22% os acidentes em trecho de rodovia de SP",
+        "url": "https://www.cnnbrasil.com.br/auto/cameras-com-ia-reduzem-em-22-os-acidentes-em-trecho-de-rodovia-de-sp/"
+      },
+      {
+        "titulo": "Câmera com IA faz número de multas crescer 28 vezes em rodovia de SP",
+        "url": "https://www.uol.com.br/carros/colunas/paula-gama/2026/11/02/camera-com-ia-faz-numero-de-multas-crescer-28-vezes-em-rodovia-de-sp.htm"
       }
     ]
 }

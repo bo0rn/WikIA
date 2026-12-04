@@ -1,18 +1,18 @@
 {
   "id": 39,
   "cat": "Outros",
-  "t": "Inteligência artificial ajuda a identificar mulheres com maior risco de câncer de mama",
-  "r": "",
-  "img": "../css/assets/imagens/noticias/N39O - ilustracao-de-tumor-na-mama.jpg",
+  "t": "Prefeitura conquista primeiro lugar em prêmio estadual com projeto de IA para a Defesa Civil",
+  "r": "A prefeitura de Curitiba conquistou o primeiro lugar em um prêmio estadual reconhecendo projetos inovadores em inteligência artificial. O projeto, desenvolvido em parceria com a Defesa Civil, utiliza IA para melhorar a detecção e resposta a desastres. A solução implementada permite uma análise mais rápida e precisa das condições de emergência, contribuindo para uma resposta mais eficiente em situações críticas.",
+  "img": "../css/assets/imagens/noticias/N39O - defesa-civil-ia.jpeg",
   "d": "30/11/2026",
   "h": " 21:26",
   "paragrafos": [
-    "Um estudo realizado por pesquisadores suecos e publicado na revista científica The Lancet demonstrou que o uso da inteligência artificial na identificação de mulheres com maior risco de câncer de mama pode reduzir em aproximadamente 80% os diagnósticos tardios. A pesquisa analisou mamografias de 59.810 mulheres por meio de um algoritmo que identificou aquelas que poderiam apresentar tumores não detectados no exame inicial. As mulheres classificadas como de maior risco foram convidadas a realizar uma ressonância magnética complementar. Entre elas, os diagnósticos tardios passaram de 26 para cinco casos a cada mil mulheres, em comparação ao acompanhamento habitual. Apesar dos resultados promissores, a tecnologia ainda está em fase de pesquisa e precisa de mais estudos e aprovação regulatória antes de ser utilizada na prática clínica."
+    "O projeto desenvolvido pela prefeitura de Curitiba e a Defesa Civil utiliza inteligência artificial para analisar dados em tempo real durante situações de emergência. A solução permite uma identificação mais rápida de áreas de risco e otimiza a alocação de recursos, melhorando a eficácia das operações de resgate."
   ],
   "fontes": [
       {
-        "titulo": "IA ajuda a reduzir em 80% diagnósticos tardios de câncer de mama",
-        "url": "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/11/30/ia-ajuda-a-reduzir-em-80-diagnosticos-tardios-de-cancer-de-mama.htm"
+        "titulo": "Prefeitura conquista primeiro lugar em prêmio estadual com projeto de IA para a Defesa Civil",
+        "url": "https://www.curitiba.pr.gov.br/noticias/prefeitura-conquista-primeiro-lugar-em-premio-estadual-com-projeto-de-ia-para-a-defesa-civil/86282?utm_content=mldn"
       }
     ]
 }
